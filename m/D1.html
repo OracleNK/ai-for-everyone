@@ -1,0 +1,935 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>try{var l=localStorage.getItem("aife:lang");if(l==="en"||l==="ur"){document.documentElement.lang=l;document.documentElement.dir=(l==="ur"?"rtl":"ltr");}}catch(e){}</script>
+<title data-en="Models, Routers &amp; Inference" data-ur="ماڈلز، راؤٹرز اور انفرنس">ماڈلز، راؤٹرز اور انفرنس</title>
+<meta name="theme-color" content="#F7F1E3">
+<link rel="preload" href="/ai-for-everyone/assets/fonts/Manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ai-for-everyone/assets/app.css">
+<link rel="manifest" href="/ai-for-everyone/manifest.webmanifest">
+</head>
+<body class="lang-ur student" data-tenant="default" data-base="/ai-for-everyone/" data-public="1" data-module="D1">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <nav class="pill-nav" aria-label="Main">
+    <a class="brand" href="/ai-for-everyone/">
+      <span class="brand-name" data-brand>AI for Everyone</span>
+      <span class="brand-ur" lang="ur" dir="rtl">سب کے لیے AI</span>
+    </a>
+    <div class="nav-tools">
+      <button id="lang-toggle" type="button" aria-label="Switch language">
+        <span class="lang-opt lang-en-opt">English</span><span class="lang-opt lang-ur-opt" lang="ur" dir="rtl">اردو</span>
+      </button>
+    </div>
+  </nav>
+</header>
+<main class="student" id="main">
+  <section class="hero" data-reveal aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="en ">D1 · 75 min · Cycle D</span><span class="ur ">D1 · 75 منٹ · سائیکل D</span></p>
+      <h1 class="hero-title" id="hero-title"><span class="en ">Models, Routers &amp; Inference</span><span class="ur ">ماڈلز، راؤٹرز اور انفرنس</span></h1>
+      <p class="hero-ur" lang="ur" dir="rtl">ماڈلز، راؤٹرز اور انفرنس</p>
+      <div class="progress-wrap">
+        <div class="progress-meta"><span class="label"><span class="en ">Progress</span><span class="ur ">پیش رفت</span></span><span class="count" id="progress-count"><span class="en">0 of 40 steps</span><span class="ur">40 میں سے 0 قدم</span></span></div>
+        <div class="progress" role="progressbar" aria-label="0 of 40 steps" aria-valuemin="0" aria-valuemax="40" aria-valuenow="0"><div class="bar" id="bar"></div></div>
+      </div>
+      <div class="hero-actions">
+        <a class="continue" href="#lessons"><span class="en ">Continue lesson 1</span><span class="ur ">پہلا سبق جاری رکھیں</span>          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <span class="hero-note"><span class="en ">Your progress is saved on this device.</span><span class="ur ">آپ کی پیش رفت اسی ڈیوائس پر محفوظ رہتی ہے۔</span></span>
+      </div>
+    </div>
+    <figure class="plate video-plate">
+    <div class="plate-frame video-frame">
+      <div class="video-placeholder">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.4"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>
+        <p class="video-soon"><span class="en ">Intro video coming soon</span><span class="ur ">تعارفی ویڈیو جلد آ رہی ہے</span></p>
+      </div>
+    </div>
+    <figcaption><span class="plate-caption"><span class="en ">Intro video</span><span class="ur ">تعارفی ویڈیو</span></span><span class="plate-no">D1</span></figcaption>
+</figure>
+  </section>
+  <div class="layout">
+    <aside class="toc" aria-label="On this page">
+  <p class="toc-title"><span class="en ">On this page</span><span class="ur ">اس صفحے پر</span></p>
+  <ol><li><a href="#jargon"><span class="n">01</span><span class="en ">Words you will meet</span><span class="ur ">یہ لفظ آپ کو ملیں گے</span></a></li><li><a href="#lessons"><span class="n">02</span><span class="en ">Lessons</span><span class="ur ">اسباق</span></a></li><li><a href="#demos"><span class="n">03</span><span class="en ">Try it</span><span class="ur ">کر کے دیکھیں</span></a></li><li><a href="#misconceptions"><span class="n">04</span><span class="en ">What people get wrong</span><span class="ur ">لوگ کیا غلط سمجھتے ہیں</span></a></li><li><a href="#practice"><span class="n">05</span><span class="en ">Your task</span><span class="ur ">آپ کا کام</span></a></li><li><a href="#quiz-section"><span class="n">06</span><span class="en ">Quiz</span><span class="ur ">کوئز</span></a></li><li><a href="#review"><span class="n">07</span><span class="en ">Come back to this</span><span class="ur ">اس پر واپس آئیں</span></a></li></ol>
+</aside>
+    <div class="content">
+      <section id="jargon" data-reveal aria-labelledby="jargon-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">01</span><h2 id="jargon-title"><span class="en ">Words you will meet</span><span class="ur ">یہ لفظ آپ کو ملیں گے</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+        <div class="words">
+<article class="card term">
+  <span class="word-index">Word 01</span>
+  <h3><span class="en ">Inference</span><span class="ur ">انفرنس</span></h3>
+  <div class="en plain">A trained model answering new input. It does not learn new weights.</div><div class="ur plain">سکھایا ہوا ماڈل نیا سوال سن کر جواب دیتا ہے، نئے وزن سیکھے بغیر۔</div>
+  <p class="analogy"><span class="en ">An experienced cook making a dish from memory.</span><span class="ur ">تجربہ کار باورچی جو یاد سے سالن بنا دیتا ہے۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 02</span>
+  <h3><span class="en ">Token</span><span class="ur ">ٹوکن</span></h3>
+  <div class="en plain">The small chunk of text the model reads or writes.</div><div class="ur plain">متن کا چھوٹا ٹکڑا جو ماڈل پڑھتا یا لکھتا ہے۔</div>
+  <p class="analogy"><span class="en ">A word-piece: sometimes a whole word, sometimes half.</span><span class="ur ">لفظ کا ٹکڑا: کبھی پورا لفظ، کبھی آدھا۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 03</span>
+  <h3><span class="en ">Context window</span><span class="ur ">کانٹیکسٹ ونڈو</span></h3>
+  <div class="en plain">How many tokens the model can hold in one request.</div><div class="ur plain">ایک درخواست میں ماڈل کتنے ٹوکن سنبھال سکتا ہے۔</div>
+  <p class="analogy"><span class="en ">The counter space in your kitchen.</span><span class="ur ">آپ کے کچن میں کام کی جگہ۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 04</span>
+  <h3><span class="en ">Router</span><span class="ur ">راؤٹر</span></h3>
+  <div class="en plain">Software that picks which model and provider answer each request.</div><div class="ur plain">وہ سافٹ ویئر جو ہر درخواست کے لیے ماڈل اور پرووائیڈر چنتا ہے۔</div>
+  <p class="analogy"><span class="en ">A taxi dispatcher.</span><span class="ur ">ٹیکسی کا ڈسپیچر۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 05</span>
+  <h3><span class="en ">Provider</span><span class="ur ">پرووائیڈر</span></h3>
+  <div class="en plain">A company or server that actually runs a model.</div><div class="ur plain">کوئی کمپنی یا سرور جو واقعی ماڈل چلاتا ہے۔</div>
+  <p class="analogy"><span class="en ">The driver who shows up.</span><span class="ur ">وہ ڈرائیور جو آ کر گاڑی چلاتا ہے۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 06</span>
+  <h3><span class="en ">Fallback</span><span class="ur ">فال بیک</span></h3>
+  <div class="en plain">The next option tried when the first fails.</div><div class="ur plain">پہلا آپشن ناکام ہو تو اگلا آپشن۔</div>
+  <p class="analogy"><span class="en ">A second bus after the first is full.</span><span class="ur ">پہلی بس بھر جائے تو دوسری۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 07</span>
+  <h3><span class="en ">Free tier</span><span class="ur ">مفت پلان</span></h3>
+  <div class="en plain">A limited free allowance, not unlimited free.</div><div class="ur plain">محدود مفت پلان، لامحدود مفت نہیں۔</div>
+  <p class="analogy"><span class="en ">A shop's free sample, not the whole bag.</span><span class="ur ">دکان کا مفت نمونہ، پورا پیکٹ نہیں۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 08</span>
+  <h3><span class="en ">Local model</span><span class="ur ">لوکل ماڈل</span></h3>
+  <div class="en plain">A model running on your own device.</div><div class="ur plain">وہ ماڈل جو آپ کے اپنے آلے پر چلتا ہے۔</div>
+  <p class="analogy"><span class="en ">Cooking at home.</span><span class="ur ">گھر پر کھانا پکانا۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 09</span>
+  <h3><span class="en ">ZDR (zero data retention)</span><span class="ur ">ZDR (ڈیٹا نہ رکھنے کی سیٹنگ)</span></h3>
+  <div class="en plain">A provider setting that does not keep your request data.</div><div class="ur plain">پرووائیڈر کی وہ سیٹنگ جس میں آپ کی درخواست کا ڈیٹا نہیں رکھا جاتا۔</div>
+  <p class="analogy"><span class="en ">A shop that tears up the receipt after the sale.</span><span class="ur ">وہ دکان جو بیچنے کے بعد پرچی پھاڑ دیتی ہے۔</span></p>
+
+</article>
+        </div>
+      </section>
+      <section id="lessons" data-reveal aria-labelledby="lessons-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">02</span><h2 id="lessons-title"><span class="en ">Lessons</span><span class="ur ">اسباق</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<article class="lesson" id="L1" data-lesson="L1">
+  <header class="lesson-head">
+    <span class="lesson-badge" aria-hidden="true">L1</span>
+    <h3 class="lesson-title"><span class="en ">&quot;Inference: is the model thinking or learning?&quot;</span><span class="ur ">&quot;انفرنس: ماڈل سوچ رہا ہے یا سیکھ رہا ہے؟&quot;</span></h3>
+    <div class="lesson-meta"><span class="meta-pill"><span class="en ">11 min</span><span class="ur ">11 منٹ</span></span><span class="meta-pill"><span class="en ">inference, token</span><span class="ur ">انفرنس، ٹوکن</span></span></div>
+  </header>
+  <div class="lesson-steps">
+  <div class="steps">
+    <div class="step" data-step="L1:Hook">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Start</span><span class="ur ">شروع</span></span>
+        <span class="step-time">0:00-0:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">When you ask AI a question, is it learning at that moment?</div><div class="ur say">جب آپ AI سے کوئی سوال پوچھتے ہیں، تو کیا وہ اسی وقت کچھ سیکھ رہا ہوتا ہے؟</div>
+
+    </div>
+    <div class="step" data-step="L1:Activate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Think back</span><span class="ur ">پہلے سوچیں</span></span>
+        <span class="step-time">0:30-1:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Have you used a calculator? It calculates, but it does not learn a new formula.</div><div class="ur say">آپ نے کیلکولیٹر استعمال کیا ہے نا؟ وہ حساب کرتا ہے، پر کوئی نیا فارمولا نہیں سیکھتا۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Promise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">What you will learn</span><span class="ur ">آج کیا سیکھیں گے</span></span>
+        <span class="step-time">1:30-2:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">After this you will tell &quot;inference&quot; and &quot;training&quot; apart.</div><div class="ur say">اس کے بعد آپ انفرنس اور ٹریننگ میں فرق کر لیں گے۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Demonstrate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Watch this</span><span class="ur ">دیکھیں</span></span>
+        <span class="step-time">2:00-6:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Training is like studying as a child: the weights change. Inference is like sitting an exam: the weights stay, but the answer is new. First the whole question is read at once (prefill). Then the answer is written one token at a time (decode). Time to first token is the wait before the first word.</div><div class="ur say">ٹریننگ بچپن کی پڑھائی جیسی ہے: وزن بدلتے ہیں۔ انفرنس امتحان دینے جیسا ہے: وزن وہی رہتے ہیں، جواب نیا ہوتا ہے۔ پہلے ماڈل پورا سوال ایک ساتھ پڑھ لیتا ہے (prefill)۔ پھر جواب ایک ایک ٹوکن کر کے لکھتا ہے (decode)۔ پہلا لفظ آنے تک جو انتظار ہوتا ہے، وہی ٹائم ٹو فرسٹ ٹوکن ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Do it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Your turn</span><span class="ur ">اب آپ</span></span>
+        <span class="step-time">6:00-8:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Ask the same question twice in your AI app. The answer may differ a little each time. Note: a new answer is not new knowledge.</div><div class="ur say">اپنی AI ایپ میں ایک ہی سوال دو بار پوچھیں۔ جواب ہر بار تھوڑا الگ ہو سکتا ہے۔ نوٹ کریں: نیا جواب، نیا علم نہیں۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Check">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Quick check</span><span class="ur ">چھوٹا سوال</span></span>
+        <span class="step-time">8:00-9:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">If the model had learned from your chat, would other users remember it too? No. Inference does not change the weights.</div><div class="ur say">اگر ماڈل آپ کی چیٹ سے سیکھتا، تو کیا دوسرے صارفین کو بھی وہی بات یاد ہوتی؟ نہیں نا۔ انفرنس وزن نہیں بدلتا۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Summarise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">In short</span><span class="ur ">خلاصہ</span></span>
+        <span class="step-time">9:00-10:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Inference is running, not learning. A token is a small piece of text.</div><div class="ur say">انفرنس چلانا ہے، سیکھنا نہیں۔ اور ٹوکن؟ متن کا ایک چھوٹا ٹکڑا۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Space it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Come back later</span><span class="ur ">بعد میں واپس</span></span>
+        <span class="step-time">10:00-11:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">In 3 days, check in your app: does it remember your old chat? If yes, that is memory or context, not weights.</div><div class="ur say">3 دن بعد اپنی ایپ میں دیکھیں: کیا وہ آپ کی پرانی چیٹ یاد رکھتی ہے؟ اگر ہاں، تو سمجھیں وہ میموری یا کانٹیکسٹ ہے، وزن نہیں۔</div>
+
+    </div>
+  </div>
+  </div>
+</article>
+<article class="lesson" id="L2" data-lesson="L2">
+  <header class="lesson-head">
+    <span class="lesson-badge" aria-hidden="true">L2</span>
+    <h3 class="lesson-title"><span class="en ">&quot;Tokens and the bill: the price of every word&quot;</span><span class="ur ">&quot;ٹوکن اور بل: ہر لفظ کی قیمت&quot;</span></h3>
+    <div class="lesson-meta"><span class="meta-pill"><span class="en ">13 min</span><span class="ur ">13 منٹ</span></span><span class="meta-pill"><span class="en ">context window, provider</span><span class="ur ">کانٹیکسٹ ونڈو، پرووائیڈر</span></span></div>
+  </header>
+  <div class="lesson-lock" hidden>
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+    <p class="lesson-lock-msg"><span class="en ">Finish Lesson 1 to open this lesson</span><span class="ur ">یہ سبق کھولنے کے لیے پہلے سبق 1 مکمل کریں</span></p>
+  </div>
+  <div class="lesson-steps">
+  <div class="steps">
+    <div class="step" data-step="L2:Hook">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Start</span><span class="ur ">شروع</span></span>
+        <span class="step-time">0:00-0:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Is your long question expensive, or your long answer? Both, but the rates differ.</div><div class="ur say">آپ کا لمبا سوال مہنگا ہے یا لمبا جواب؟ دونوں، پر ریٹ الگ ہیں۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Activate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Think back</span><span class="ur ">پہلے سوچیں</span></span>
+        <span class="step-time">0:30-1:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">An electricity meter: the more you use, the bigger the bill. AI's meter is the token.</div><div class="ur say">بجلی کا میٹر: جتنا استعمال، اتنا بل۔ AI کا میٹر ٹوکن ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Promise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">What you will learn</span><span class="ur ">آج کیا سیکھیں گے</span></span>
+        <span class="step-time">1:30-2:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">After this you can estimate the cost of one task yourself.</div><div class="ur say">اس کے بعد آپ ایک کام کی لاگت خود اندازہ لگا لیں گے۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Demonstrate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Watch this</span><span class="ur ">دیکھیں</span></span>
+        <span class="step-time">2:00-7:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">The formula is input tokens divided by one million, times the input price, plus output tokens divided by one million, times the output price. On 16 November 2026, OpenRouter measured a median of $0.41 per million input tokens and $1.93 per million output tokens across 354 paid text models. Example: 2,000 input and 500 output, at $0.10 and $0.50 per million, gives $0.00045. The context window matters too: every turn sends all the old text again, so long chats cost more. The provider is the company or server that runs the model. One model can have many providers, each with its own price.</div><div class="ur say">فارمولا یہ ہے: ان پٹ ٹوکن کو دس لاکھ سے تقسیم کریں، ان پٹ قیمت سے ضرب دیں، اور اسی طرح آؤٹ پٹ ٹوکن کو دس لاکھ سے تقسیم کر کے آؤٹ پٹ قیمت سے ضرب دیں، پھر دونوں جمع کر دیں۔ 16 نومبر 2026 کو OpenRouter نے 354 پیڈ ٹیکسٹ ماڈلز پر درمیانی قیمت ناپی: $0.41 فی ملین ان پٹ ٹوکن اور $1.93 فی ملین آؤٹ پٹ ٹوکن۔ فرض کریں 2,000 ان پٹ اور 500 آؤٹ پٹ، $0.10 اور $0.50 فی ملین پر، تو $0.00045 بنتا ہے۔ کانٹیکسٹ ونڈو بھی اہم ہے: ہر باری میں سارا پرانا متن دوبارہ بھیجنا پڑتا ہے، اس لیے لمبی چیٹ مہنگی ہوتی ہے۔ پرووائیڈر وہ کمپنی یا سرور ہے جو ماڈل چلاتا ہے۔ ایک ماڈل کے کئی پرووائیڈر ہو سکتے ہیں، ہر ایک کی قیمت الگ۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Do it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Your turn</span><span class="ur ">اب آپ</span></span>
+        <span class="step-time">7:00-10:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Take the tokens from your last task and fill the formula (build Step 4).</div><div class="ur say">پچھلے کام کے ٹوکن لیں اور فارمولا بھر دیں (بلڈ قدم 4)۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Check">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Quick check</span><span class="ur ">چھوٹا سوال</span></span>
+        <span class="step-time">10:00-11:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Why is output usually dearer than input? Output tokens are made one by one, so they need more compute.</div><div class="ur say">آؤٹ پٹ عام طور پر ان پٹ سے مہنگا کیوں ہے؟ آؤٹ پٹ ٹوکن ایک ایک کر کے بنتے ہیں، اس لیے زیادہ کمپیوٹ چاہیے۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Summarise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">In short</span><span class="ur ">خلاصہ</span></span>
+        <span class="step-time">11:00-12:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Bill = input + output + repeated context. Short chat, small bill.</div><div class="ur say">بل = ان پٹ + آؤٹ پٹ + دہرایا ہوا کانٹیکسٹ۔ چیٹ چھوٹی، بل چھوٹا۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Space it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Come back later</span><span class="ur ">بعد میں واپس</span></span>
+        <span class="step-time">12:00-12:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">In 3 weeks, list your 3 most expensive tasks and see which could have been shorter.</div><div class="ur say">3 ہفتے بعد اس مہینے کے اپنے 3 سب سے مہنگے کام لکھیں اور دیکھیں کون سا چھوٹا ہو سکتا تھا۔</div>
+
+    </div>
+  </div>
+  </div>
+</article>
+<article class="lesson" id="L3" data-lesson="L3">
+  <header class="lesson-head">
+    <span class="lesson-badge" aria-hidden="true">L3</span>
+    <h3 class="lesson-title"><span class="en ">&quot;Router: one door, many models&quot;</span><span class="ur ">&quot;راؤٹر: ایک دروازہ، بہت سے ماڈل&quot;</span></h3>
+    <div class="lesson-meta"><span class="meta-pill"><span class="en ">12 min</span><span class="ur ">12 منٹ</span></span><span class="meta-pill"><span class="en ">router</span><span class="ur ">راؤٹر</span></span></div>
+  </header>
+  <div class="lesson-lock" hidden>
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+    <p class="lesson-lock-msg"><span class="en ">Finish Lesson 2 to open this lesson</span><span class="ur ">یہ سبق کھولنے کے لیے پہلے سبق 2 مکمل کریں</span></p>
+  </div>
+  <div class="lesson-steps">
+  <div class="steps">
+    <div class="step" data-step="L3:Hook">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Start</span><span class="ur ">شروع</span></span>
+        <span class="step-time">0:00-0:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Do you know which model got your request? You only picked one name.</div><div class="ur say">آپ کو پتہ ہے آپ کی درخواست کون سے ماڈل تک گئی؟ آپ نے تو صرف ایک نام چنا تھا۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Activate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Think back</span><span class="ur ">پہلے سوچیں</span></span>
+        <span class="step-time">0:30-1:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">On a taxi app you type the place; the app picks the driver. You do not.</div><div class="ur say">ٹیکسی ایپ پر آپ جگہ لکھتے ہیں، ایپ ڈرائیور چنتی ہے۔ آپ نہیں چنتے۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Promise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">What you will learn</span><span class="ur ">آج کیا سیکھیں گے</span></span>
+        <span class="step-time">1:30-2:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">After this you will know the router's 4 jobs: model, provider, load balance, failover.</div><div class="ur say">اس کے بعد آپ راؤٹر کے 4 کام جان لیں گے: ماڈل، پرووائیڈر، لوڈ بیلنس، فیل اوور۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Demonstrate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Watch this</span><span class="ur ">دیکھیں</span></span>
+        <span class="step-time">2:00-7:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">You send one request. The router picks a model, then a provider that hosts it, using price, speed, uptime and cache. The suffixes help: :nitro prefers speed, :floor prefers price, and openrouter/auto lets the router pick the model. The gateway is the door; the router is the decision inside.</div><div class="ur say">آپ ایک درخواست بھیجتے ہیں۔ راؤٹر پہلے ماڈل چنتا ہے، پھر وہ پرووائیڈر جو اسے چلاتا ہے، قیمت، رفتار، اپ ٹائم اور کیشے دیکھ کر۔ کچھ لاحقے مدد کرتے ہیں: :nitro رفتار کو ترجیح دیتا ہے، :floor قیمت کو، اور openrouter/auto میں راؤٹر خود ماڈل چن لیتا ہے۔ گیٹ وے دروازہ ہے؛ راؤٹر اندر کا فیصلہ۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Do it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Your turn</span><span class="ur ">اب آپ</span></span>
+        <span class="step-time">7:00-9:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Open one model on the OpenRouter models page. Note: how many providers, the price, the context size.</div><div class="ur say">OpenRouter کے ماڈلز صفحے پر ایک ماڈل کھولیں۔ نوٹ کریں: کتنے پرووائیڈر ہیں، قیمت کیا ہے، کانٹیکسٹ سائز کتنا۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Check">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Quick check</span><span class="ur ">چھوٹا سوال</span></span>
+        <span class="step-time">9:00-10:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Can the same model cost different prices at two providers? Yes. That is why the router picks.</div><div class="ur say">کیا ایک ہی ماڈل دو پرووائیڈرز پر الگ قیمت پر ہو سکتا ہے؟ ہاں، بالکل۔ اسی لیے راؤٹر چنتا ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Summarise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">In short</span><span class="ur ">خلاصہ</span></span>
+        <span class="step-time">10:00-11:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Router = model + provider + balance + failover.</div><div class="ur say">راؤٹر = ماڈل + پرووائیڈر + بیلنس + فیل اوور۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Space it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Come back later</span><span class="ur ">بعد میں واپس</span></span>
+        <span class="step-time">11:00-12:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">In 3 days, open your OpenRouter activity. Which provider answered? Was it the cheap one?</div><div class="ur say">3 دن بعد اپنی OpenRouter ایکٹیویٹی دیکھیں: کس پرووائیڈر نے جواب دیا، اور کیا وہی سستا تھا؟</div>
+
+    </div>
+  </div>
+  </div>
+</article>
+<article class="lesson" id="L4" data-lesson="L4">
+  <header class="lesson-head">
+    <span class="lesson-badge" aria-hidden="true">L4</span>
+    <h3 class="lesson-title"><span class="en ">&quot;Subscription, free tier, or local?&quot;</span><span class="ur ">&quot;سبسکرپشن، مفت پلان، یا لوکل؟&quot;</span></h3>
+    <div class="lesson-meta"><span class="meta-pill"><span class="en ">13 min</span><span class="ur ">13 منٹ</span></span><span class="meta-pill"><span class="en ">free tier, local model</span><span class="ur ">مفت پلان، لوکل ماڈل</span></span></div>
+  </header>
+  <div class="lesson-lock" hidden>
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+    <p class="lesson-lock-msg"><span class="en ">Finish Lesson 3 to open this lesson</span><span class="ur ">یہ سبق کھولنے کے لیے پہلے سبق 3 مکمل کریں</span></p>
+  </div>
+  <div class="lesson-steps">
+  <div class="steps">
+    <div class="step" data-step="L4:Hook">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Start</span><span class="ur ">شروع</span></span>
+        <span class="step-time">0:00-0:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Is $20 a month better than free? The answer depends on your work.</div><div class="ur say">کیا مہینے کے $20 مفت سے بہتر ہیں؟ یہ تو آپ کے کام پر ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L4:Activate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Think back</span><span class="ur ">پہلے سوچیں</span></span>
+        <span class="step-time">0:30-1:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">A mobile package: how much data, how many calls. You pick by use.</div><div class="ur say">موبائل پیکج: کتنا ڈیٹا، کتنی کالز۔ آپ اپنے استعمال کے حساب سے چنتے ہیں۔</div>
+
+    </div>
+    <div class="step" data-step="L4:Promise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">What you will learn</span><span class="ur ">آج کیا سیکھیں گے</span></span>
+        <span class="step-time">1:30-2:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">After this you can read a table and pick your route.</div><div class="ur say">اس کے بعد آپ ٹیبل دیکھ کر اپنے لیے راستہ چن لیں گے۔</div>
+
+    </div>
+    <div class="step" data-step="L4:Demonstrate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Watch this</span><span class="ur ">دیکھیں</span></span>
+        <span class="step-time">2:00-7:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Five routes, December 2026 prices, and [check current price] on every row. OpenCode Go is $10 a month (Plus $40, Teams $20 per member). It suits a daily coding agent, but has per-model dollar limits and mostly open models. Nous Portal Plus is $20 a month (Free $0, Super $100, Ultra $200). It suits Hermes and hosted tools; limits reset daily, weekly and monthly, and free is free models only. OpenRouter free costs $0, good for learning and small tests, but gives 50 requests a day and free endpoints may train on your data. OpenRouter credits are pay per token plus 5.5% on top-up; you must watch the bill. Local Ollama has no subscription, is good for privacy and no internet, but needs laptop memory, speed and 64K context for Hermes.</div><div class="ur say">پانچ راستے، دسمبر 2026 کی قیمتیں، اور ہر سطر پر [check current price]۔ OpenCode Go مہینے کے $10 (Plus $40، Teams $20 فی ممبر)۔ یہ روز کوڈنگ کرنے والے ایجنٹ کے لیے ٹھیک ہے، مگر فی ماڈل ڈالر کی حدیں ہیں اور زیادہ تر ماڈلز اوپن ہیں۔ Nous Portal Plus مہینے کے $20 (Free $0، Super $100، Ultra $200)۔ یہ Hermes اور ہوسٹڈ ٹولز کے لیے ٹھیک ہے؛ حدیں روزانہ، ہفتہ وار اور ماہانہ حساب سے ری سیٹ ہوتی ہیں، اور مفت میں صرف مفت ماڈلز ملتے ہیں۔ OpenRouter مفت $0 ہے، سیکھنے اور چھوٹے تجربات کے لیے اچھا، مگر روزانہ 50 درخواستیں اور مفت اینڈ پوائنٹس آپ کے ڈیٹا پر ٹریننگ کر سکتے ہیں۔ OpenRouter کریڈٹس ٹوکن کے حساب سے، جمع کرواتے وقت 5.5% اضافی؛ بل پر نظر رکھنی پڑے گی۔ لوکل Ollama کا کوئی سبسکرپشن نہیں، پرائیویسی اور بغیر انٹرنیٹ کے لیے اچھا، مگر لیپ ٹاپ کی میموری، رفتار اور Hermes کے لیے 64K کانٹیکسٹ چاہیے۔</div>
+
+    </div>
+    <div class="step" data-step="L4:Do it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Your turn</span><span class="ur ">اب آپ</span></span>
+        <span class="step-time">7:00-10:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Write one real job of yours and pick a route: &quot;My job is ___. I choose ___ because ___.&quot;</div><div class="ur say">اپنا ایک اصل کام لکھیں اور راستہ چنیں: &quot;میرا کام ______ ہے۔ میں ______ چنتا ہوں کیونکہ ______۔&quot;</div>
+
+    </div>
+    <div class="step" data-step="L4:Check">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Quick check</span><span class="ur ">چھوٹا سوال</span></span>
+        <span class="step-time">10:00-11:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">You are stuck: free model, but 2,000 requests this month. What now? Credits, Go, or a local fallback. Not more accounts.</div><div class="ur say">آپ پھنس گئے: مفت ماڈل، مگر اس مہینے 2000 درخواستیں۔ اب کیا کریں؟ کریڈٹس، Go، یا لوکل فال بیک۔ مزید اکاؤنٹس نہیں۔</div>
+
+    </div>
+    <div class="step" data-step="L4:Summarise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">In short</span><span class="ur ">خلاصہ</span></span>
+        <span class="step-time">11:00-12:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Free means limits and data. Paid means ease. Local means privacy and hardware.</div><div class="ur say">مفت کا مطلب حدیں اور ڈیٹا۔ پیڈ کا مطلب آسانی۔ لوکل کا مطلب پرائیویسی اور ہارڈ ویئر۔</div>
+
+    </div>
+    <div class="step" data-step="L4:Space it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Come back later</span><span class="ur ">بعد میں واپس</span></span>
+        <span class="step-time">12:00-12:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">In 3 days, write last month's AI spending and see which route would have been cheaper.</div><div class="ur say">3 دن بعد پچھلے مہینے کا AI خرچ لکھیں اور دیکھیں کون سا راستہ سستا پڑتا۔</div>
+
+    </div>
+  </div>
+  </div>
+</article>
+<article class="lesson" id="L5" data-lesson="L5">
+  <header class="lesson-head">
+    <span class="lesson-badge" aria-hidden="true">L5</span>
+    <h3 class="lesson-title"><span class="en ">&quot;Fallback and privacy: a real backup or a show?&quot;</span><span class="ur ">&quot;فال بیک اور پرائیویسی: اصل بیک اپ یا دکھاوا؟&quot;</span></h3>
+    <div class="lesson-meta"><span class="meta-pill"><span class="en ">13 min</span><span class="ur ">13 منٹ</span></span><span class="meta-pill"><span class="en ">fallback, ZDR</span><span class="ur ">فال بیک، ZDR</span></span></div>
+  </header>
+  <div class="lesson-lock" hidden>
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+    <p class="lesson-lock-msg"><span class="en ">Finish Lesson 4 to open this lesson</span><span class="ur ">یہ سبق کھولنے کے لیے پہلے سبق 4 مکمل کریں</span></p>
+  </div>
+  <div class="lesson-steps">
+  <div class="steps">
+    <div class="step" data-step="L5:Hook">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Start</span><span class="ur ">شروع</span></span>
+        <span class="step-time">0:00-0:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Your backup provider is down too. Now what?</div><div class="ur say">آپ کا بیک اپ پرووائیڈر بھی ڈاؤن ہے۔ اب کیا کریں؟</div>
+
+    </div>
+    <div class="step" data-step="L5:Activate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Think back</span><span class="ur ">پہلے سوچیں</span></span>
+        <span class="step-time">0:30-1:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">A 20-year-old UPS: it runs when the power goes. But what if the UPS is broken too?</div><div class="ur say">بیس سال پرانا UPS: بجلی جاتے ہی چلتا ہے۔ پر اگر UPS بھی خراب ہو؟</div>
+
+    </div>
+    <div class="step" data-step="L5:Promise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">What you will learn</span><span class="ur ">آج کیا سیکھیں گے</span></span>
+        <span class="step-time">1:30-2:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">After this you can tell a real fallback from a fake one.</div><div class="ur say">اس کے بعد آپ اصل فال بیک اور دکھاوے والے فال بیک میں فرق کر لیں گے۔</div>
+
+    </div>
+    <div class="step" data-step="L5:Demonstrate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Watch this</span><span class="ur ">دیکھیں</span></span>
+        <span class="step-time">2:00-7:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">In Hermes, fallback_providers is a chain: primary, then fallback 1, then fallback 2. It runs on rate limits, server errors, login failures or dropped connections. In opencode, the support changed across versions. As of late 2026, v2 retries the same model and may stop the session. A model chain came from plugins and pull requests, not a stable core setting [check your opencode version]. For privacy: OpenRouter keeps prompt logging off by default and stores metadata. Providers may train. A ZDR tier exists. data_collection: &quot;deny&quot; asks the provider not to keep or use the request.</div><div class="ur say">Hermes میں fallback_providers ایک زنجیر ہے: پرائمری، پھر فال بیک 1، پھر فال بیک 2۔ یہ ریٹ لمٹ، سرور ایرر، آتھ فیل، یا کنکشن ٹوٹنے پر کام کرتی ہے۔ opencode میں، 2026 کے آخر تک، v2 وہی ماڈل دوبارہ آزما سکتا ہے اور دوبارہ کوششوں کے بعد سیشن روک سکتا ہے؛ ماڈل کی ترتیب پلگ انز اور پل ریکوئسٹس سے آئی، مستحکم کور سیٹنگ سے نہیں، اس لیے [اپنا opencode ورژن دیکھیں]۔ پرائیویسی: OpenRouter ڈیفالٹ میں پرامپٹ لاگنگ بند رکھتا ہے اور میٹا ڈیٹا رکھتا ہے؛ پرووائیڈرز ٹریننگ کر سکتے ہیں؛ ZDR کا درجہ موجود ہے؛ data_collection: &quot;deny&quot; کا مطلب ہے: آپ درخواست کے ساتھ کہتے ہیں کہ ڈیٹا نہ رکھا جائے، نہ استعمال ہو۔</div>
+
+    </div>
+    <div class="step" data-step="L5:Do it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Your turn</span><span class="ur ">اب آپ</span></span>
+        <span class="step-time">7:00-10:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Run hermes fallback list. Write which provider fallback 1 and 2 use. If both are on the same provider, add another.</div><div class="ur say">hermes fallback list چلائیں۔ لکھیں کہ فال بیک 1 اور 2 کون سا پرووائیڈر استعمال کرتے ہیں۔ اگر دونوں ایک ہی پرووائیڈر پر ہیں، تو ایک اور شامل کریں۔</div>
+
+    </div>
+    <div class="step" data-step="L5:Check">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Quick check</span><span class="ur ">چھوٹا سوال</span></span>
+        <span class="step-time">10:00-11:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Does the fallback run when the primary has a wrong model name? No: that error happens before the request is sent.</div><div class="ur say">کیا فال بیک تب چلے گا جب پرائمری کا ماڈل نام ہی غلط ہو؟ نہیں: وہ ایرر درخواست بھیجنے سے پہلے آتا ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L5:Summarise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">In short</span><span class="ur ">خلاصہ</span></span>
+        <span class="step-time">11:00-12:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Fallback is a second road, on a different provider. Privacy is the router, the provider and your setting.</div><div class="ur say">فال بیک دوسرا راستہ ہے، الگ پرووائیڈر پر۔ پرائیویسی راؤٹر، پرووائیڈر اور آپ کی سیٹنگ، تینوں سے بنتی ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L5:Space it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Come back later</span><span class="ur ">بعد میں واپس</span></span>
+        <span class="step-time">12:00-12:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">In 3 weeks, open your privacy settings again: is &quot;free models may train&quot; on? Do you want that?</div><div class="ur say">3 ہفتے بعد اپنی پرائیویسی سیٹنگز دوبارہ کھولیں: کیا &quot;مفت ماڈلز ٹریننگ کر سکتے ہیں&quot; آن ہے؟ کیا آپ یہ چاہتے ہیں؟</div>
+
+    </div>
+  </div>
+  </div>
+</article>
+      </section>
+      <section id="demos" data-reveal aria-labelledby="demos-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">03</span><h2 id="demos-title"><span class="en ">Try it</span><span class="ur ">کر کے دیکھیں</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<article class="card demo" id="D1">
+  <h3><span class="en ">Build lab: the cost card</span><span class="ur ">بلڈ لیب: کاسٹ کارڈ</span></h3>
+  
+  <ul class="demo-list"><li><span class="en ">Sign up at openrouter.ai with email or Google. Open openrouter.ai/keys, click Create Key, name it d1-lab, and copy the key. It looks like sk-or-.... You see it once; later you cannot read the whole key again. Keep it in a password manager or in ~/.hermes/.env. Do not share it, screenshot it or send it on WhatsApp. Make one account only: several accounts to dodge rate limits breaks the terms and leads to a ban.</span><span class="ur ">openrouter.ai پر ای میل یا گوگل سے سائن اپ کریں۔ openrouter.ai/keys کھولیں، Create Key دبائیں، نام d1-lab رکھیں، اور کی کاپی کریں۔ یہ sk-or-... جیسی دکھتی ہے۔ یہ صرف ایک بار نظر آتی ہے؛ بعد میں پوری کی دوبارہ نہیں پڑھ سکتے۔ اسے پاس ورڈ مینیجر یا ~/.hermes/.env میں رکھیں۔ کسی کو نہ دیں، اسکرین شاٹ نہ لیں، واٹس ایپ پر نہ بھیجیں۔ ایک ہی اکاؤنٹ بنائیں: ریٹ لمٹ سے بچنے کے لیے کئی اکاؤنٹس بنانا شرائط کے خلاف ہے، اور اس سے اکاؤنٹ بین بھی ہو سکتا ہے۔</span></li><li><span class="en ">Run these two lines. In opencode, type /connect and choose OpenRouter. Paste the key. Then /models → OpenRouter → pick a :free model (see today's list at https://openrouter.ai/models). You should see the model name in the status bar. Check that /models shows it ticked. If the key was pasted with a space, connect again. If the model list is empty, check the internet.</span><span class="ur ">یہ دو لائنیں چلائیں۔ opencode میں /connect لکھیں اور OpenRouter چنیں۔ کی پیسٹ کریں۔ پھر /models → OpenRouter → کوئی :free ماڈل چنیں (آج کی فہرست https://openrouter.ai/models پر)۔ اسٹیٹس بار میں ماڈل کا نام دکھنا چاہیے۔ /models دوبارہ کھول کر دیکھیں کہ وہی ماڈل ٹک ہے۔ اگر کی میں اسپیس کے ساتھ پیسٹ ہوئی، دوبارہ /connect کریں۔ اگر ماڈل کی فہرست خالی ہو تو انٹرنیٹ چیک کریں۔</span><pre class="code"><code class="lang-bash">cd ~/d0-lab
+opencode</code></pre></li><li><span class="en ">Make a file d1-task.txt and paste this prompt into it (or use your own topic). Then paste it in opencode. You should get 5 bullets and a 3-row table. Check that the columns are right and that the model did not invent a number. If it did, say: &quot;Use only the numbers in the text. Write 'not given' for anything else.&quot;</span><span class="ur ">ایک فائل d1-task.txt بنائیں اور یہ پرامپٹ اس میں پیسٹ کریں (یا اپنا موضوع استعمال کریں)۔ پھر اسے opencode میں پیسٹ کریں۔ آپ کو 5 بلیٹ اور 3 سطروں والا ٹیبل ملنا چاہیے۔ دیکھیں کہ کالم ٹھیک ہیں اور ماڈل نے کوئی نیا نمبر نہیں بنایا۔ اگر بنایا ہو، تو کہیں: &quot;صرف متن میں موجود نمبر استعمال کریں۔ جو نہیں ہے اس کے لیے 'not given' لکھیں۔&quot;</span><pre class="code"><code class="lang-text">Neeche wala text parh kar: (1) 5 bullet summary, (2) ek table jismein &quot;kaam&quot; aur &quot;faida&quot; columns hoon. Sirf diya hua text use karo, kuch naya mat banao.
+
+Text: &quot;Hamari dukaan mein 3 kaam hote hain: orders lena, stock check karna, aur customer ko reminder bhejna. Orders subah zyada aate hain. Stock hafte mein ek baar check hota hai. Reminders un customers ko jate hain jinka order 3 din se zyada late hai. Pichhle mahine 120 orders aaye, 15 reminders bheje gaye, aur 9 customers ne dobara order kiya.&quot;</code></pre></li><li><span class="en ">Open openrouter.ai/activity. You should see your request, the model name, prompt and completion tokens, and the cost. Write these down: model, input tokens, output tokens, cost in USD. On a :free model the cost is $0, but the tokens are real. So we calculate what it would have cost on a paid model. Take the model's price per million tokens from its page on openrouter.ai/models.</span><span class="ur ">openrouter.ai/activity کھولیں۔ آپ کو اپنی درخواست، ماڈل کا نام، پرامپٹ اور کمپلیشن ٹوکن، اور لاگت نظر آنی چاہیے۔ یہ لکھ لیں: ماڈل، ان پٹ ٹوکن، آؤٹ پٹ ٹوکن، ڈالر میں لاگت۔ :free ماڈل پر لاگت $0 ہوتی ہے، مگر ٹوکن اصل ہوتے ہیں۔ اسی لیے ہم حساب لگاتے ہیں کہ پیڈ ماڈل پر کتنی لگتی۔ ماڈل کی فی ملین قیمت اس کے صفحے سے لیں، openrouter.ai/models پر۔</span><pre class="code"><code>cost = (input_tokens ÷ 1,000,000 × input_price)
+     + (output_tokens ÷ 1,000,000 × output_price)</code></pre></li><li><span class="en ">Worked example, with hypothetical numbers only to show the method: 2,000 input tokens, 500 output tokens, $0.10 per million input and $0.50 per million output. Input: 2,000 ÷ 1,000,000 × 0.10 = $0.0002. Output: 500 ÷ 1,000,000 × 0.50 = $0.00025. Total: $0.00045, less than a cent. This is not any real model's price; use your own model's price. Checkpoint: your calculation is in your notes, with the price and the date. Optional, if you want and can afford it: add $5 credit, run the same task on a cheap paid model, and compare the actual cost with your calculated cost. Free path: calculated cost only.</span><span class="ur ">فرضی نمبروں سے ایک حساب دیکھیں، صرف طریقہ سمجھانے کے لیے: 2,000 ان پٹ ٹوکن، 500 آؤٹ پٹ ٹوکن، $0.10 فی ملین ان پٹ اور $0.50 فی ملین آؤٹ پٹ۔ ان پٹ: 2,000 ÷ 1,000,000 × 0.10 = $0.0002۔ آؤٹ پٹ: 500 ÷ 1,000,000 × 0.50 = $0.00025۔ کل: $0.00045، ایک سینٹ سے بھی کم۔ یہ کسی اصل ماڈل کی قیمت نہیں؛ اپنے ماڈل کی قیمت لگائیں۔ چیک پوائنٹ: آپ کا حساب نوٹ میں لکھا ہو، قیمت اور تاریخ کے ساتھ۔ اختیاری، اگر چاہیں اور برداشت کر سکیں: $5 کریڈٹ ڈال کر وہی کام کسی سستے پیڈ ماڈل پر چلائیں، اور اصل لاگت اپنے حساب سے ملائیں۔ مفت راستہ: صرف حساب لگائی ہوئی لاگت۔</span></li><li><span class="en ">Run hermes model. Pick OpenRouter as the provider, the same key (or OPENROUTER_API_KEY), and the same :free model or another free one. You should get a Hermes answer to the same task. Checkpoint: run the second command. You should get the same 5 bullets and table. If file paths or newlines cause trouble, run the third, small test.</span><span class="ur ">hermes model چلائیں۔ پرووائیڈر OpenRouter چنیں، وہی کی (یا OPENROUTER_API_KEY)، اور وہی :free ماڈل یا کوئی دوسرا مفت ماڈل۔ اسی کام کا جواب Hermes سے بھی ملنا چاہیے۔ چیک پوائنٹ: دوسری کمانڈ چلائیں۔ وہی 5 بلیٹ اور ٹیبل ملنا چاہیے۔ اگر فائل پاتھ یا نئی لائنیں مسئلہ کریں، تو تیسرا چھوٹا ٹیسٹ چلائیں۔</span><pre class="code"><code class="lang-bash">hermes model</code></pre>
+<pre class="code"><code class="lang-bash">hermes chat -q &quot;$(cat d1-task.txt)&quot;</code></pre>
+<pre class="code"><code class="lang-bash">hermes chat -q &quot;Reply with exactly: HERMES_OK&quot;</code></pre></li><li><span class="en ">Run hermes fallback add. Pick OpenRouter, then a second free model, from a different family if you can. Then list and check. You should see the primary model and numbered fallback entries. Checkpoint: at least one fallback, with the exact model ID. Testing a fallback is hard, because it only runs on an error: rate limit, 5xx, auth or connection. An easy test is to give the primary something that will hit the rate limit, or to run during an outage. A fallback does not cover a wrong model name (a startup error) or a context overflow (that needs a smaller prompt). If the entry is incomplete, remove it and add it again.</span><span class="ur ">hermes fallback add چلائیں۔ OpenRouter چنیں، پھر دوسرا مفت ماڈل، ہو سکے تو الگ فیملی سے۔ پھر لسٹ اور چیک کریں۔ آپ کو پرائمری ماڈل اور نمبر والے فال بیک اندراج نظر آنے چاہییں۔ چیک پوائنٹ: کم از کم ایک فال بیک، اور اس کا ماڈل ID بالکل ٹھیک۔ فال بیک جانچنا مشکل ہے، کیونکہ وہ صرف ایرر پر چلتا ہے: ریٹ لمٹ، 5xx، آتھ یا کنکشن۔ آسان ٹیسٹ: پرائمری کو ایسی چیز دیں جس سے ریٹ لمٹ لگے، یا آؤٹیج کے وقت چلائیں۔ فال بیک غلط ماڈل نام (اسٹارٹ اپ ایرر) اور کانٹیکسٹ اوور فلو (اس کے لیے چھوٹا پرامپٹ چاہیے) پر نہیں چلتا۔ اگر اندراج ادھورا ہو، ہٹا کر دوبارہ شامل کریں۔</span><pre class="code"><code class="lang-bash">hermes fallback add</code></pre>
+<pre class="code"><code class="lang-bash">hermes fallback list
+hermes fallback check</code></pre></li><li><span class="en ">This is a fallback inside the router, outside Hermes. In a terminal, with the key in an environment variable, run the command below. Put two current free model IDs in place of MODEL_A and MODEL_B (https://openrouter.ai/models). You should get a JSON answer, and its &quot;model&quot; field tells you which model answered. If it fails: 404 means a wrong slug, 401 means the key is missing, 429 means the free limit. Later: a paid model after a :free one in the models array is dangerous, because the fallback can bill you.</span><span class="ur ">یہ راؤٹر کے اندر کا فال بیک ہے، Hermes کے باہر۔ ٹرمینل میں، کی کو انوائرنمنٹ ویریبل میں رکھ کر، نیچے والی کمانڈ چلائیں۔ MODEL_A اور MODEL_B کی جگہ آج کے دو مفت ماڈل IDs لکھیں (https://openrouter.ai/models)۔ آپ کو JSON جواب ملنا چاہیے، اور اس کا &quot;model&quot; فیلڈ بتاتا ہے کس ماڈل نے جواب دیا۔ اگر ناکام ہو: 404 کا مطلب غلط سلگ، 401 کا مطلب کی نہیں ملی، 429 کا مطلب مفت حد۔ آگے کے لیے: models لسٹ میں :free کے بعد پیڈ ماڈل رکھنا خطرناک ہے، کیونکہ فال بیک بل بھیج سکتا ہے۔</span><pre class="code"><code class="lang-bash">curl https://openrouter.ai/api/v1/chat/completions \
+  -H &quot;Authorization: Bearer $OPENROUTER_API_KEY&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d '{
+    &quot;models&quot;: [&quot;MODEL_A:free&quot;, &quot;MODEL_B:free&quot;],
+    &quot;messages&quot;: [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Reply with OK&quot;}]
+  }'</code></pre></li><li><span class="en ">Write d1-cost.md with every line filled: no ______ left. You should see the whole card with cat d1-cost.md, with dates and numbers.</span><span class="ur ">d1-cost.md لکھیں، ہر سطر بھری ہوئی: کوئی ______ نہ بچے۔ cat d1-cost.md پر پورا کارڈ نظر آئے گا، تاریخوں اور نمبروں کے ساتھ۔</span><pre class="code"><code class="lang-markdown"># D1 cost card
+Date: 2026-__-__
+Harness: opencode + Hermes
+Router: OpenRouter
+Primary model: ______
+Fallback model: ______
+
+## Task
+(one line: kya kaha)
+
+## Measured
+Input tokens: ______
+Output tokens: ______
+Actual cost: $______
+List price (input/output per 1M): ______ / ______
+Calculated cost: $______
+
+## Privacy
+OpenRouter prompt logging: off / on
+Provider may train: yes / no / unknown
+ZDR enforced: yes / no
+
+## One line
+Is task ki asli cost ______ thi, aur mujhe yeh pata chala kyunki ______.</code></pre></li></ul>
+</article>
+<article class="card demo" id="D2">
+  <h3><span class="en ">&quot;Break it: what goes wrong, and why&quot;</span><span class="ur ">&quot;توڑیں: کیا غلط ہوتا ہے، اور کیوں&quot;</span></h3>
+  
+  <ul class="demo-list"><li><span class="en ">Symptom: 429 Too Many Requests, or &quot;rate limit exceeded&quot;. Cause: the free tier limit (50 requests a day) or a busy provider. Fix: wait a little; set a fallback; if it is daily work, buy credit or a plan. Do not make many accounts.</span><span class="ur ">علامت: 429 Too Many Requests، یا &quot;rate limit exceeded&quot;۔ وجہ: مفت پلان کی حد (روزانہ 50 درخواستیں) یا پرووائیڈر مصروف۔ حل: تھوڑی دیر رکیں؛ فال بیک لگائیں؛ اگر روز کا کام ہے تو کریڈٹ یا پلان لیں۔ کئی اکاؤنٹس نہ بنائیں۔</span></li><li><span class="en ">Symptom: a fallback is set, but work still stopped. Cause: both entries are on the same provider or endpoint. Fix: add a fallback on another provider, or a local model.</span><span class="ur ">علامت: فال بیک لگا ہے، مگر کام پھر بھی رک گیا۔ وجہ: دونوں اندراج ایک ہی پرووائیڈر یا اینڈ پوائنٹ پر ہیں۔ حل: دوسرے پرووائیڈر کا فال بیک شامل کریں، یا لوکل ماڈل۔</span></li><li><span class="en ">Symptom: the bill jumped. Cause: a paid model fallback ran after a :free primary. Fix: remove the paid model from the models array, or set a budget limit.</span><span class="ur ">علامت: بل اچانک بڑھ گیا۔ وجہ: :free پرائمری کے بعد پیڈ ماڈل فال بیک چلا۔ حل: models لسٹ سے پیڈ ماڈل ہٹائیں، یا بجٹ کی حد لگائیں۔</span></li><li><span class="en ">Symptom: &quot;Context length exceeded&quot;. Cause: the document or chat is bigger than the context window. Fix: split the document, make a summary, or choose a model with a bigger context.</span><span class="ur ">علامت: &quot;Context length exceeded&quot;۔ وجہ: دستاویز یا چیٹ کانٹیکسٹ ونڈو سے بڑی ہے۔ حل: دستاویز کو حصوں میں بانٹیں، خلاصہ بنائیں، یا بڑے کانٹیکسٹ والا ماڈل چنیں۔</span></li><li><span class="en ">Symptom: 404 model not found. Cause: an old or wrong model slug. Fix: copy today's exact slug from the OpenRouter models page.</span><span class="ur ">علامت: 404 model not found۔ وجہ: پرانا یا غلط ماڈل سلگ۔ حل: OpenRouter کے ماڈلز صفحے سے آج کا بالکل ٹھیک سلگ کاپی کریں۔</span></li></ul>
+</article>
+<article class="card demo" id="D3">
+  <h3><span class="en ">Where the cost card lives</span><span class="ur ">کاسٹ کارڈ کہاں کام آتا ہے</span></h3>
+  
+  <ul class="demo-list"><li><span class="en ">Daily life: you want to understand an electricity bill. You give the bill's text to a free model: &quot;separate units, slab and tax.&quot; The router picks the first free model. If it is busy, the fallback takes the second, and your chat does not break. The bill has your account number, so remove it first, or use a local model. Also check your monthly spend: a long chat (the whole bill every turn) is expensive, so start a new chat.</span><span class="ur ">روزمرہ زندگی: بجلی کا بل سمجھنا ہے۔ بل کا متن ایک مفت ماڈل کو دیں: &quot;یونٹس، سلیب اور ٹیکس الگ کریں۔&quot; راؤٹر پہلا مفت ماڈل چنتا ہے۔ اگر وہ مصروف ہو، تو فال بیک دوسرا لے لیتا ہے، اور آپ کی چیٹ نہیں ٹوٹتی۔ بل پر آپ کا اکاؤنٹ نمبر ہوتا ہے، اس لیے پہلے وہ ہٹائیں، یا لوکل ماڈل استعمال کریں۔ مہینے کا خرچ بھی دیکھیں: لمبی چیٹ (ہر بار پورا بل) مہنگی ہوتی ہے، اس لیے نئی چیٹ کھولیں۔</span></li><li><span class="en ">Business: a &quot;read the price list&quot; bot for a shop. A supplier's PDF price list becomes text, then a table. At 100 queries a day the free tier is not enough, so set a budget for OpenCode Go or OpenRouter credits. At night, with slow internet, use a local Ollama fallback, if the laptop can give 64K context. Every week, one line: &quot;This week $____ spent, $____ of work done.&quot; The rule: pay for the solution, not for the model's name. Router + fallback + budget = trust.</span><span class="ur ">کاروبار: دکان کے لیے &quot;قیمت کی فہرست سمجھو&quot; بوٹ۔ سپلائر کی PDF قیمت کی فہرست متن بنتی ہے، پھر ٹیبل۔ روزانہ 100 سوالوں پر مفت پلان کافی نہیں، اس لیے OpenCode Go یا OpenRouter کریڈٹس کا بجٹ طے کریں۔ رات کو سست انٹرنیٹ پر لوکل Ollama فال بیک، اگر لیپ ٹاپ 64K کانٹیکسٹ دے سکے۔ ہر ہفتے ایک لائن: &quot;اس ہفتے $____ خرچ، $____ کام ہوا۔&quot; قاعدہ: حل کے لیے پیسے دیں، ماڈل کے نام کے لیے نہیں۔ راؤٹر + فال بیک + بجٹ = بھروسہ۔</span></li></ul>
+</article>
+      </section>
+      <section id="misconceptions" data-reveal aria-labelledby="misconceptions-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">04</span><h2 id="misconceptions-title"><span class="en ">What people get wrong</span><span class="ur ">لوگ کیا غلط سمجھتے ہیں</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“Inference means the model is learning from me.”</span><span class="ur ">“انفرنس کا مطلب ہے کہ ماڈل مجھ سے سیکھ رہا ہے۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">No: inference runs the frozen model. The weights do not change.</span><span class="ur ">نہیں: انفرنس جمے ہوئے ماڈل کو چلاتا ہے۔ وزن وہی کے وہی رہتے ہیں۔</span></p></div>
+  </div>
+
+</div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“A token is a word.”</span><span class="ur ">“ٹوکن ایک لفظ ہے۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">It can be a word, part of a word, punctuation or a character. Counts differ by model.</span><span class="ur ">یہ پورا لفظ، لفظ کا حصہ، کوئی نشان یا ایک حرف ہو سکتا ہے۔ ہر ماڈل کی گنتی الگ ہوتی ہے۔</span></p></div>
+  </div>
+
+</div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“Free models are completely free.”</span><span class="ur ">“مفت ماڈل بالکل مفت ہوتے ہیں۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">You pay with limits, and often with data: some free endpoints may train on prompts.</span><span class="ur ">آپ حدوں سے دیتے ہیں، اور اکثر ڈیٹا سے بھی: کچھ مفت اینڈ پوائنٹس آپ کے پرامپٹس پر ٹریننگ کر سکتے ہیں۔</span></p></div>
+  </div>
+
+</div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“A fallback means nothing can fail.”</span><span class="ur ">“فال بیک کا مطلب ہے کہ کچھ ناکام نہیں ہو سکتا۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">A fallback on the same provider fails with it. It must fail differently to help.</span><span class="ur ">اسی پرووائیڈر کا فال بیک اس کے ساتھ ہی ناکام ہو جاتا ہے۔ مدد کے لیے اسے کسی اور طریقے سے ناکام ہونا چاہیے۔</span></p></div>
+  </div>
+
+</div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“The router charges extra.”</span><span class="ur ">“راؤٹر اضافی پیسے لیتا ہے۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">OpenRouter says there is no markup on inference; the fee is on credit purchases.</span><span class="ur ">OpenRouter کے مطابق انفرنس پر کوئی اضافی مارک اپ نہیں؛ فیس کریڈٹ خریدنے پر لگتی ہے۔</span></p></div>
+  </div>
+
+</div>
+      </section>
+      <section id="practice" data-reveal aria-labelledby="practice-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">05</span><h2 id="practice-title"><span class="en ">Your task</span><span class="ur ">آپ کا کام</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+        <div class="note-card">
+          <p class="note-label"><span class="en ">Say it back</span><span class="ur ">ایک بار دہرائیں</span></p>
+          <div class="en ">Take one real (but not private) job from your home: a recipe, a school worksheet, or a shop receipt with no name or number.<br>1) Run the same prompt on two free models with OpenRouter. 2) Note both token counts and times. 3) Write one line: &quot;The difference was ___, and next time I will choose ___ because ___.&quot;<br>Post only 3 lines and a screenshot in the WhatsApp group, if nothing is private.<br>Fun challenge, 10 minutes, &quot;Cost Detective&quot;: three tasks, (1) shorten a 10-line paragraph to 3 lines, (2) translate it into Urdu, (3) make a 10-bullet summary of a 5-page document. First guess which will cost most and why (30 seconds). Then run all three on a small free model and compare tokens with your guess. Win by having the closest guess, with the right reason. The reason is usually output tokens (answer length) and input context (the PDF goes again every time).</div><div class="ur ">گھر کا کوئی اصل (مگر نجی نہ ہونے والا) کام لیں: کوئی ترکیب، اسکول کی ورک شیٹ، یا دکان کی پرچی جس پر کوئی نام یا نمبر نہ ہو۔<br>1) ایک ہی پرامپٹ OpenRouter پر دو مفت ماڈلز سے چلائیں۔ 2) دونوں کے ٹوکن اور وقت نوٹ کریں۔ 3) ایک لائن لکھیں: &quot;فرق ______ تھا، اور اگلی بار میں ______ چنوں گا کیونکہ ______۔&quot;<br>واٹس ایپ گروپ میں صرف 3 لائنیں اور اسکرین شاٹ بھیجیں، اگر کوئی نجی چیز نہ ہو۔<br>مزے کا چیلنج، 10 منٹ، &quot;کاسٹ جاسوس&quot;: تین کام، (1) 10 سطروں کا پیراگراف 3 سطروں میں چھوٹا کریں، (2) اس کا اردو ترجمہ کریں، (3) 5 صفحات کی دستاویز کا 10 بلیٹ خلاصہ بنائیں۔ پہلے اندازہ لگائیں کون سا سب سے مہنگا ہوگا اور کیوں (30 سیکنڈ)۔ پھر تینوں ایک چھوٹے مفت ماڈل پر چلائیں اور ٹوکن اپنے اندازے سے ملائیں۔ جیت: جس کا اندازہ سب سے قریب ہو، اور وجہ بھی صحیح ہو۔ وجہ عموماً آؤٹ پٹ ٹوکن (جواب کی لمبائی) اور ان پٹ کانٹیکسٹ (PDF ہر بار دوبارہ جاتا ہے) ہوتی ہے۔</div>
+        </div>
+      </section>
+      <section id="quiz-section" data-reveal aria-labelledby="quiz-section-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">06</span><h2 id="quiz-section-title"><span class="en ">Quiz</span><span class="ur ">کوئز</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<form id="quiz" data-module="D1">
+<fieldset class="card q" data-id="Q1" data-answer="b">
+  <legend><span class="en ">Do the model's weights change during inference?</span><span class="ur ">کیا انفرنس کے دوران ماڈل کے وزن بدل جاتے ہیں؟</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a"><input type="radio" name="Q1" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">Yes, with every answer</span><span class="ur ">ہاں، ہر جواب کے ساتھ</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b" data-correct="1"><input type="radio" name="Q1" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">No, they stay the same</span><span class="ur ">نہیں، وہی رہتے ہیں</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q1" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">Only at night</span><span class="ur ">صرف رات کو</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">Inference is a forward-only pass. It does not update the weights.</span><span class="ur ">انفرنس صرف آگے کی طرف ایک پاس ہے۔ یہ وزن اپ ڈیٹ نہیں کرتا۔</span></p>
+</fieldset>
+<fieldset class="card q" data-id="Q2" data-answer="b">
+  <legend><span class="en ">1,000 input tokens and 500 output tokens, at $1 per million input and $3 per million output. What is the cost?</span><span class="ur ">1,000 ان پٹ ٹوکن اور 500 آؤٹ پٹ ٹوکن، $1 فی ملین ان پٹ اور $3 فی ملین آؤٹ پٹ۔ لاگت کتنی ہے؟</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a"><input type="radio" name="Q2" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">$0.001</span><span class="ur ">$0.001</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b" data-correct="1"><input type="radio" name="Q2" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">$0.0025</span><span class="ur ">$0.0025</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q2" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">$0.01</span><span class="ur ">$0.01</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">1,000 / 1M × 1 = $0.001. 500 / 1M × 3 = $0.0015. Total: $0.0025.</span><span class="ur ">1,000 / 1M × 1 = $0.001۔ 500 / 1M × 3 = $0.0015۔ کل: $0.0025۔</span></p>
+</fieldset>
+<fieldset class="card q" data-id="Q3" data-answer="a">
+  <legend><span class="en ">What are the router's two layers?</span><span class="ur ">راؤٹر کی دو تہیں کون سی ہیں؟</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a" data-correct="1"><input type="radio" name="Q3" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">Model choice and provider choice</span><span class="ur ">ماڈل کا انتخاب اور پرووائیڈر کا انتخاب</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b"><input type="radio" name="Q3" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">Urdu and English</span><span class="ur ">اردو اور انگریزی</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q3" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">Free and paid</span><span class="ur ">مفت اور پیڈ</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">Model routing sits on top of provider routing.</span><span class="ur ">ماڈل راؤٹنگ پرووائیڈر راؤٹنگ کے اوپر ہوتی ہے۔</span></p>
+</fieldset>
+<fieldset class="card q" data-id="Q4" data-answer="b">
+  <legend><span class="en ">Your fallback is on the same provider that is down. What happens?</span><span class="ur ">آپ کا فال بیک اسی پرووائیڈر پر ہے جو ڈاؤن ہے۔ کیا ہوگا؟</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a"><input type="radio" name="Q4" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">The fallback saves the day</span><span class="ur ">فال بیک بچا لے گا</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b" data-correct="1"><input type="radio" name="Q4" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">Both fail</span><span class="ur ">دونوں ناکام ہوں گے</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q4" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">The model becomes cheaper</span><span class="ur ">ماڈل سستا ہو جائے گا</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">A backup must fail differently to help.</span><span class="ur ">بیک اپ کو مدد دینے کے لیے کسی اور طریقے سے ناکام ہونا چاہیے۔</span></p>
+</fieldset>
+<fieldset class="card q" data-id="Q5" data-answer="b">
+  <legend><span class="en ">You want to give a bank statement to AI. What is the safest default?</span><span class="ur ">آپ بینک اسٹیٹمنٹ AI کو دینا چاہتے ہیں۔ سب سے محفوظ راستہ؟</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a"><input type="radio" name="Q5" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">A free model, send everything</span><span class="ur ">مفت ماڈل، سب کچھ بھیج دیں</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b" data-correct="1"><input type="radio" name="Q5" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">A local model or a ZDR provider, and remove the account number first</span><span class="ur ">لوکل ماڈل یا ZDR پرووائیڈر، اور پہلے اکاؤنٹ نمبر ہٹا دیں</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q5" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">A public chat room</span><span class="ur ">کوئی پبلک چیٹ روم</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">Local keeps data on the device, ZDR limits retention, and you should share the least data.</span><span class="ur ">لوکل ڈیٹا آلے پر رکھتا ہے، ZDR ڈیٹا زیادہ دیر رکھنے نہیں دیتا، اور آپ کو کم سے کم ڈیٹا دینا چاہیے۔</span></p>
+</fieldset>
+<button type="submit" class="primary"><span class="en ">Check my answers</span><span class="ur ">میرے جواب چیک کریں</span></button>
+</form>
+      </section>
+      <section id="review" data-reveal aria-labelledby="review-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">07</span><h2 id="review-title"><span class="en ">Come back to this</span><span class="ur ">اس پر واپس آئیں</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<div class="reminder">
+  <span class="reminder-mark" aria-hidden="true">3d</span>
+  <div>
+    <p class="note-label"><span class="en ">after 3 days</span><span class="ur ">3 دن بعد</span></p>
+    <div class="en ">Open d1-cost.md. Run one new small task and use the token formula again. Was your estimate better this time?</div><div class="ur ">d1-cost.md کھولیں۔ ایک نیا چھوٹا کام چلائیں اور ٹوکن کا فارمولا دوبارہ لگائیں۔ کیا اس بار آپ کا اندازہ بہتر تھا؟</div>
+  </div>
+</div>
+<div class="reminder">
+  <span class="reminder-mark" aria-hidden="true">3w</span>
+  <div>
+    <p class="note-label"><span class="en ">after 3 weeks</span><span class="ur ">3 ہفتے بعد</span></p>
+    <div class="en ">Look again at your OpenRouter activity and your Hermes fallback list. Three questions: which model cost most? How often did the fallback run? Is there a setting you do not like?</div><div class="ur ">اپنی OpenRouter ایکٹیویٹی اور Hermes فال بیک لسٹ دوبارہ دیکھیں۔ تین سوال: کس ماڈل پر سب سے زیادہ خرچ ہوا؟ فال بیک کتنی بار چلا؟ کوئی سیٹنگ ہے جو آپ کو پسند نہیں؟</div>
+  </div>
+</div>
+      </section>
+    </div>
+  </div>
+</main>
+<script src="/ai-for-everyone/assets/app.js"></script>
+</body>
+</html>

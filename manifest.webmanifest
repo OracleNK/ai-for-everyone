@@ -1,0 +1,9 @@
+{
+  "name": "AI for Everyone",
+  "short_name": "AI for Everyone",
+  "start_url": "/ai-for-everyone/",
+  "scope": "/ai-for-everyone/",
+  "display": "standalone",
+  "background_color": "#F7F1E3",
+  "theme_color": "#14584A"
+}

@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>try{var l=localStorage.getItem("aife:lang");if(l==="en"||l==="ur"){document.documentElement.lang=l;document.documentElement.dir=(l==="ur"?"rtl":"ltr");}}catch(e){}</script>
+<title data-en="The Agent Loop + Tools" data-ur="ایجنٹ کا لوپ اور ٹولز">ایجنٹ کا لوپ اور ٹولز</title>
+<meta name="theme-color" content="#F7F1E3">
+<link rel="preload" href="/ai-for-everyone/assets/fonts/Manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ai-for-everyone/assets/app.css">
+<link rel="manifest" href="/ai-for-everyone/manifest.webmanifest">
+</head>
+<body class="lang-ur student" data-tenant="default" data-base="/ai-for-everyone/" data-public="1" data-module="C2">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <nav class="pill-nav" aria-label="Main">
+    <a class="brand" href="/ai-for-everyone/">
+      <span class="brand-name" data-brand>AI for Everyone</span>
+      <span class="brand-ur" lang="ur" dir="rtl">سب کے لیے AI</span>
+    </a>
+    <div class="nav-tools">
+      <button id="lang-toggle" type="button" aria-label="Switch language">
+        <span class="lang-opt lang-en-opt">English</span><span class="lang-opt lang-ur-opt" lang="ur" dir="rtl">اردو</span>
+      </button>
+    </div>
+  </nav>
+</header>
+<main class="student" id="main">
+  <section class="hero" data-reveal aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="en ">C2 · 40 min · Cycle C</span><span class="ur ">C2 · 40 منٹ · سائیکل C</span></p>
+      <h1 class="hero-title" id="hero-title"><span class="en ">The Agent Loop + Tools</span><span class="ur ">ایجنٹ کا لوپ اور ٹولز</span></h1>
+      <p class="hero-ur" lang="ur" dir="rtl">ایجنٹ کا لوپ اور ٹولز</p>
+      <div class="progress-wrap">
+        <div class="progress-meta"><span class="label"><span class="en ">Progress</span><span class="ur ">پیش رفت</span></span><span class="count" id="progress-count"><span class="en">0 of 40 steps</span><span class="ur">40 میں سے 0 قدم</span></span></div>
+        <div class="progress" role="progressbar" aria-label="0 of 40 steps" aria-valuemin="0" aria-valuemax="40" aria-valuenow="0"><div class="bar" id="bar"></div></div>
+      </div>
+      <div class="hero-actions">
+        <a class="continue" href="#lessons"><span class="en ">Continue lesson 1</span><span class="ur ">پہلا سبق جاری رکھیں</span>          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <span class="hero-note"><span class="en ">Your progress is saved on this device.</span><span class="ur ">آپ کی پیش رفت اسی ڈیوائس پر محفوظ رہتی ہے۔</span></span>
+      </div>
+    </div>
+    <figure class="plate video-plate">
+    <div class="plate-frame video-frame">
+      <div class="video-placeholder">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.4"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>
+        <p class="video-soon"><span class="en ">Intro video coming soon</span><span class="ur ">تعارفی ویڈیو جلد آ رہی ہے</span></p>
+      </div>
+    </div>
+    <figcaption><span class="plate-caption"><span class="en ">Intro video</span><span class="ur ">تعارفی ویڈیو</span></span><span class="plate-no">C2</span></figcaption>
+</figure>
+  </section>
+  <div class="layout">
+    <aside class="toc" aria-label="On this page">
+  <p class="toc-title"><span class="en ">On this page</span><span class="ur ">اس صفحے پر</span></p>
+  <ol><li><a href="#jargon"><span class="n">01</span><span class="en ">Words you will meet</span><span class="ur ">یہ لفظ آپ کو ملیں گے</span></a></li><li><a href="#lessons"><span class="n">02</span><span class="en ">Lessons</span><span class="ur ">اسباق</span></a></li><li><a href="#demos"><span class="n">03</span><span class="en ">Try it</span><span class="ur ">کر کے دیکھیں</span></a></li><li><a href="#misconceptions"><span class="n">04</span><span class="en ">What people get wrong</span><span class="ur ">لوگ کیا غلط سمجھتے ہیں</span></a></li><li><a href="#practice"><span class="n">05</span><span class="en ">Your task</span><span class="ur ">آپ کا کام</span></a></li><li><a href="#quiz-section"><span class="n">06</span><span class="en ">Quiz</span><span class="ur ">کوئز</span></a></li><li><a href="#review"><span class="n">07</span><span class="en ">Come back to this</span><span class="ur ">اس پر واپس آئیں</span></a></li></ol>
+</aside>
+    <div class="content">
+      <section id="jargon" data-reveal aria-labelledby="jargon-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">01</span><h2 id="jargon-title"><span class="en ">Words you will meet</span><span class="ur ">یہ لفظ آپ کو ملیں گے</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+        <div class="words">
+<article class="card term">
+  <span class="word-index">Word 01</span>
+  <h3><span class="en ">Agent loop</span><span class="ur ">ایجنٹ لوپ</span></h3>
+  <div class="en plain">The repeat cycle: decide, act, look, repeat.</div><div class="ur plain">چکر جو بار بار چلتا ہے: فیصلہ، کام، نتیجہ دیکھیں، دہرائیں۔</div>
+  <p class="analogy"><span class="en ">Washing dishes: scrub, look, scrub again until clean.</span><span class="ur ">برتن دھوتے ہیں: رگڑیں، دیکھیں، صاف نہ ہو تو دوبارہ رگڑیں۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 02</span>
+  <h3><span class="en ">Tool</span><span class="ur ">ٹول</span></h3>
+  <div class="en plain">One action the model may request.</div><div class="ur plain">ایک کام، جو ماڈل کرنے کو کہہ سکتا ہے۔</div>
+  <p class="analogy"><span class="en ">A hand: open, search, send.</span><span class="ur ">ایک ہاتھ: کچھ کھولنا، ڈھونڈنا، بھیجنا۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 03</span>
+  <h3><span class="en ">Tool call</span><span class="ur ">ٹول کال</span></h3>
+  <div class="en plain">The model's written request: run this tool with these inputs.</div><div class="ur plain">ماڈل کی لکھی ہوئی درخواست: یہ ٹول، ان ان پٹس کے ساتھ چلائیں۔</div>
+  <p class="analogy"><span class="en ">A filled-in order slip.</span><span class="ur ">بھری ہوئی آرڈر پرچی۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 04</span>
+  <h3><span class="en ">Function calling</span><span class="ur ">فنکشن کالنگ</span></h3>
+  <div class="en plain">The general system for offering tools and receiving tool calls.</div><div class="ur plain">ٹولز دینے اور ٹول کال واپس لینے کا عام طریقہ۔</div>
+  <p class="analogy"><span class="en ">A menu plus an order pad.</span><span class="ur ">مینو، اور ساتھ آرڈر لکھنے کا پیڈ۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 05</span>
+  <h3><span class="en ">Stop condition</span><span class="ur ">رکنے کی شرط</span></h3>
+  <div class="en plain">The rule that ends the loop: done, failed, or too many tries.</div><div class="ur plain">وہ اصول جو لوپ بند کر دیتا ہے: کام ہو گیا، ناکام ہو گیا، یا کوششیں زیادہ ہو گئیں۔</div>
+  <p class="analogy"><span class="en ">A timer on the washing machine.</span><span class="ur ">واشنگ مشین پر لگا ہوا ٹائمر۔</span></p>
+
+</article>
+        </div>
+      </section>
+      <section id="lessons" data-reveal aria-labelledby="lessons-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">02</span><h2 id="lessons-title"><span class="en ">Lessons</span><span class="ur ">اسباق</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<article class="lesson" id="L1" data-lesson="L1">
+  <header class="lesson-head">
+    <span class="lesson-badge" aria-hidden="true">L1</span>
+    <h3 class="lesson-title"><span class="en ">The loop</span><span class="ur ">لوپ</span></h3>
+    <div class="lesson-meta"><span class="meta-pill"><span class="en ">8 min</span><span class="ur ">8 منٹ</span></span><span class="meta-pill"><span class="en ">agent loop, step</span><span class="ur ">ایجنٹ لوپ، قدم</span></span></div>
+  </header>
+  <div class="lesson-steps">
+  <div class="steps">
+    <div class="step" data-step="L1:Hook">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Start</span><span class="ur ">شروع</span></span>
+        <span class="step-time">0:00-1:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Look at this rider on a map. It tried a road, saw traffic, tried another. That is a loop.</div><div class="ur say">نقشے پر اس سوار کو دیکھیں۔ ایک راستہ لیا، آگے ٹریفک دیکھی، تو دوسرا راستہ لے لیا۔ یہی چکر لوپ ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Activate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Think back</span><span class="ur ">پہلے سوچیں</span></span>
+        <span class="step-time">1:00-2:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">You do this too: cook, taste, add salt, taste again.</div><div class="ur say">آپ بھی تو یہی کرتے ہیں: سالن پکائیں، چکھیں، نمک ڈالیں، پھر چکھیں۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Promise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">What you will learn</span><span class="ur ">آج کیا سیکھیں گے</span></span>
+        <span class="step-time">2:00-2:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">After this you can narrate any agent out loud in four words.</div><div class="ur say">اس کے بعد آپ کوئی بھی ایجنٹ چار لفظوں میں زور سے سنا سکیں گے۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Demonstrate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Watch this</span><span class="ur ">دیکھیں</span></span>
+        <span class="step-time">2:30-4:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Read one agent step at a time and label it. Decide what you need: I need the price. Act on it: search. Observe the result, then repeat.</div><div class="ur say">ایجنٹ کا ایک ایک قدم پڑھیں اور اس پر لیبل لگائیں۔ فیصلہ: قیمت چاہیے۔ کام: سرچ چلایا۔ نتیجہ دیکھا۔ پھر دہرائیں۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Do it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Your turn</span><span class="ur ">اب آپ</span></span>
+        <span class="step-time">4:30-6:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Ask an agent a small task and write each beat on paper as it happens.</div><div class="ur say">ایجنٹ کو کوئی چھوٹا کام دیں، اور جوں جوں قدم اٹھے، کاغذ پر لکھتے جائیں۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Check">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Quick check</span><span class="ur ">چھوٹا سوال</span></span>
+        <span class="step-time">6:30-7:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Which beat tells the agent it was wrong? Observe.</div><div class="ur say">غلطی کا پتا کس مرحلے سے چلتا ہے؟ نتیجہ دیکھنے سے۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Summarise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">In short</span><span class="ur ">خلاصہ</span></span>
+        <span class="step-time">7:00-7:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Decide, act, observe, repeat, until done.</div><div class="ur say">فیصلہ، کام، نتیجہ، دہرائی۔ یہی چکر، جب تک کام نہ ہو جائے۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Space it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Come back later</span><span class="ur ">بعد میں واپس</span></span>
+        <span class="step-time">7:30-8:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Tomorrow, watch any automated thing (ATM, maps) and find the loop.</div><div class="ur say">کل کوئی بھی خودکار چیز دیکھیں (ATM، نقشہ) اور اس کا لوپ پکڑیں۔</div>
+
+    </div>
+  </div>
+  </div>
+</article>
+<article class="lesson" id="L2" data-lesson="L2">
+  <header class="lesson-head">
+    <span class="lesson-badge" aria-hidden="true">L2</span>
+    <h3 class="lesson-title"><span class="en ">Tools: the agent's hands</span><span class="ur ">ٹولز: ایجنٹ کے ہاتھ</span></h3>
+    <div class="lesson-meta"><span class="meta-pill"><span class="en ">8 min</span><span class="ur ">8 منٹ</span></span><span class="meta-pill"><span class="en ">tool, tool call</span><span class="ur ">ٹول، ٹول کال</span></span></div>
+  </header>
+  <div class="lesson-lock" hidden>
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+    <p class="lesson-lock-msg"><span class="en ">Finish Lesson 1 to open this lesson</span><span class="ur ">یہ سبق کھولنے کے لیے پہلے سبق 1 مکمل کریں</span></p>
+  </div>
+  <div class="lesson-steps">
+  <div class="steps">
+    <div class="step" data-step="L2:Hook">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Start</span><span class="ur ">شروع</span></span>
+        <span class="step-time">0:00-1:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">The model can write search for chairs, but it cannot touch the internet. Something else does that.</div><div class="ur say">ماڈل لکھ سکتا ہے: کرسی سرچ کرو۔ مگر انٹرنیٹ کو چھونا اس کے بس میں نہیں۔ وہ کام کوئی اور کرتا ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Activate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Think back</span><span class="ur ">پہلے سوچیں</span></span>
+        <span class="step-time">1:00-2:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">You can say send the money. The app is what actually sends it.</div><div class="ur say">کہنے میں آپ کہہ سکتے ہیں: پیسے بھیج دو۔ مگر پیسے بھیجنے کا کام ایپ کرتی ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Promise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">What you will learn</span><span class="ur ">آج کیا سیکھیں گے</span></span>
+        <span class="step-time">2:00-2:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">After this you will know what a tool is and who runs it.</div><div class="ur say">اس کے بعد آپ کو پتا ہو جائے گا: ٹول کیا ہے، اور اسے چلاتا کون ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Demonstrate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Watch this</span><span class="ur ">دیکھیں</span></span>
+        <span class="step-time">2:30-4:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Show a small tool menu: search_web, read_file, send_email. Each has a name, a purpose and inputs.</div><div class="ur say">ایک چھوٹا سا ٹول مینو دکھائیں: search_web، read_file، send_email۔ ہر ایک کا ایک نام ہے، ایک کام ہے، اور کچھ ان پٹس ہیں۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Do it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Your turn</span><span class="ur ">اب آپ</span></span>
+        <span class="step-time">4:30-6:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Write your own tool menu for a shop: check_price, add_to_khata, send_reminder.</div><div class="ur say">اپنی دکان کے لیے ٹول مینو لکھیں: check_price، add_to_khata، send_reminder۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Check">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Quick check</span><span class="ur ">چھوٹا سوال</span></span>
+        <span class="step-time">6:30-7:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">If the model writes send_reminder but nobody runs it, did the reminder go? No.</div><div class="ur say">ماڈل send_reminder لکھ دے، مگر کوئی اسے چلائے نہیں۔ تو یاد دہانی گئی؟ نہیں۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Summarise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">In short</span><span class="ur ">خلاصہ</span></span>
+        <span class="step-time">7:00-7:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Tool = one action. The harness runs it when the model asks.</div><div class="ur say">ٹول = ایک کام۔ ماڈل کہے، اور ہارنیس اسے چلا دیتا ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Space it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Come back later</span><span class="ur ">بعد میں واپس</span></span>
+        <span class="step-time">7:30-8:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Next week, ask an app: what can you do, not just say?</div><div class="ur say">اگلے ہفتے کسی ایپ سے پوچھیں: کر کیا سکتے ہیں، صرف کہہ کیا سکتے ہیں؟</div>
+
+    </div>
+  </div>
+  </div>
+</article>
+<article class="lesson" id="L3" data-lesson="L3">
+  <header class="lesson-head">
+    <span class="lesson-badge" aria-hidden="true">L3</span>
+    <h3 class="lesson-title"><span class="en ">Function calling, without the code</span><span class="ur ">فنکشن کالنگ، کوڈ کے بغیر</span></h3>
+    <div class="lesson-meta"><span class="meta-pill"><span class="en ">9 min</span><span class="ur ">9 منٹ</span></span><span class="meta-pill"><span class="en ">function calling, arguments</span><span class="ur ">فنکشن کالنگ، آرگیومنٹس</span></span></div>
+  </header>
+  <div class="lesson-lock" hidden>
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+    <p class="lesson-lock-msg"><span class="en ">Finish Lesson 2 to open this lesson</span><span class="ur ">یہ سبق کھولنے کے لیے پہلے سبق 2 مکمل کریں</span></p>
+  </div>
+  <div class="lesson-steps">
+  <div class="steps">
+    <div class="step" data-step="L3:Hook">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Start</span><span class="ur ">شروع</span></span>
+        <span class="step-time">0:00-1:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">You already know this pattern: it is a form. It has a name, an amount and a reason. You fill it in, and someone processes it.</div><div class="ur say">یہ طریقہ آپ پہلے سے جانتے ہیں: یہ ایک فارم ہے۔ نام، رقم، وجہ۔ آپ بھریں، کوئی اسے آگے چلائے گا۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Activate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Think back</span><span class="ur ">پہلے سوچیں</span></span>
+        <span class="step-time">1:00-2:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">An order slip at a dhaba: table 4, two chai. The cook does not guess.</div><div class="ur say">ڈھابے پر آرڈر کی پرچی: میز 4، دو چائے۔ باورچی اندازہ نہیں لگاتا، پرچی پڑھتا ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Promise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">What you will learn</span><span class="ur ">آج کیا سیکھیں گے</span></span>
+        <span class="step-time">2:00-2:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">After this you will understand the arguments part, which is where mistakes happen.</div><div class="ur say">اس کے بعد آپ آرگیومنٹس کو سمجھ جائیں گے، اور غلطی عموماً اسی میں ہوتی ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Demonstrate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Watch this</span><span class="ur ">دیکھیں</span></span>
+        <span class="step-time">2:30-5:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Here is a tool call in plain words. Send a reminder to Ali for 500. Then a bad one: Ali, five hundred, written in words. Ask: what should happen? Check before running.</div><div class="ur say">یہ ہے ایک ٹول کال، سیدھے الفاظ میں: علی کو 500 روپے کی یاد دہانی بھیجو۔ اب ایک غلط کال: علی، پانچ سو، الفاظ میں۔ سوچیں: ہونا کیا چاہیے تھا؟ چلانے سے پہلے جانچیں۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Do it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Your turn</span><span class="ur ">اب آپ</span></span>
+        <span class="step-time">5:30-7:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Fill a fake slip for book_appointment with 3 fields. Then make one field wrong on purpose.</div><div class="ur say">book_appointment کے لیے فرضی پرچی بھریں، جس میں 3 خانے ہوں۔ پھر ایک خانہ جان بوجھ کر غلط بھر دیں۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Check">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Quick check</span><span class="ur ">چھوٹا سوال</span></span>
+        <span class="step-time">7:30-8:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Why must the app check the slip, and not just trust it? The model can produce invalid or invented values.</div><div class="ur say">ایپ پرچی کو خود کیوں جانچتی ہے، بس بھروسہ کیوں نہیں کر لیتی؟ کیونکہ ماڈل غلط یا خود ساختہ اقدار بھی دے سکتا ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Summarise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">In short</span><span class="ur ">خلاصہ</span></span>
+        <span class="step-time">8:00-8:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">The model fills the slip. The app checks and runs it.</div><div class="ur say">ماڈل پرچی بھرتا ہے، اور ایپ اسے جانچ کر چلاتی ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Space it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Come back later</span><span class="ur ">بعد میں واپس</span></span>
+        <span class="step-time">8:30-9:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">In 3 days, explain arguments to someone using the dhaba slip.</div><div class="ur say">3 دن بعد: ڈھابے کی پرچی کی مثال سے کسی کو آرگیومنٹس سمجھا دیں۔</div>
+
+    </div>
+  </div>
+  </div>
+</article>
+<article class="lesson" id="L4" data-lesson="L4">
+  <header class="lesson-head">
+    <span class="lesson-badge" aria-hidden="true">L4</span>
+    <h3 class="lesson-title"><span class="en ">Watch a full run, start to finish</span><span class="ur ">ایک پورا کام شروع سے آخر تک دیکھیں</span></h3>
+    <div class="lesson-meta"><span class="meta-pill"><span class="en ">8 min</span><span class="ur ">8 منٹ</span></span><span class="meta-pill"><span class="en ">stop condition, checkpoint</span><span class="ur ">رکنے کی شرط، چیک پوائنٹ</span></span></div>
+  </header>
+  <div class="lesson-lock" hidden>
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+    <p class="lesson-lock-msg"><span class="en ">Finish Lesson 3 to open this lesson</span><span class="ur ">یہ سبق کھولنے کے لیے پہلے سبق 3 مکمل کریں</span></p>
+  </div>
+  <div class="lesson-steps">
+  <div class="steps">
+    <div class="step" data-step="L4:Hook">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Start</span><span class="ur ">شروع</span></span>
+        <span class="step-time">0:00-1:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Now we watch without pausing, and catch one mistake.</div><div class="ur say">اب ہم پورا کام بغیر روکے دیکھیں گے، اور ایک غلطی پکڑیں گے۔</div>
+
+    </div>
+    <div class="step" data-step="L4:Activate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Think back</span><span class="ur ">پہلے سوچیں</span></span>
+        <span class="step-time">1:00-2:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Remember: the loop stops only when a rule says so.</div><div class="ur say">یاد رکھیں: لوپ تبھی رکتا ہے، جب کوئی اصول کہے۔</div>
+
+    </div>
+    <div class="step" data-step="L4:Promise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">What you will learn</span><span class="ur ">آج کیا سیکھیں گے</span></span>
+        <span class="step-time">2:00-2:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">After this you can spot a runaway loop.</div><div class="ur say">اس کے بعد آپ بے قابو ہوتا لوپ فوراً پہچان لیں گے۔</div>
+
+    </div>
+    <div class="step" data-step="L4:Demonstrate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Watch this</span><span class="ur ">دیکھیں</span></span>
+        <span class="step-time">2:30-5:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Watch a recorded run with 6 steps. The task: find 3 prices and make a list. Count the steps. Point at the moment it repeats the same search twice, a common failure.</div><div class="ur say">6 قدموں والا ایک ریکارڈ شدہ کام دیکھیں۔ کام: تین قیمتیں ڈھونڈ کر فہرست بنانا۔ قدم گنیں۔ پھر وہ لمحہ دکھائیں جب وہی سرچ دوبارہ ہوتی ہے، یہ عام غلطی ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L4:Do it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Your turn</span><span class="ur ">اب آپ</span></span>
+        <span class="step-time">5:30-6:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Write: what went wrong, and what rule would have stopped it earlier?</div><div class="ur say">لکھیں: کیا غلط ہوا، اور کون سا اصول اسے پہلے ہی روک دیتا؟</div>
+
+    </div>
+    <div class="step" data-step="L4:Check">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Quick check</span><span class="ur ">چھوٹا سوال</span></span>
+        <span class="step-time">6:30-7:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">What ends the loop? Done, failure, or a limit like max steps or time.</div><div class="ur say">لوپ کیا ختم کرتا ہے؟ کام مکمل، ناکامی، یا کوئی حد، جیسے زیادہ سے زیادہ قدم یا وقت۔</div>
+
+    </div>
+    <div class="step" data-step="L4:Summarise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">In short</span><span class="ur ">خلاصہ</span></span>
+        <span class="step-time">7:00-7:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Loops need brakes: a goal, a limit, and a human checkpoint.</div><div class="ur say">لوپ کو بریک چاہیے: ایک مقصد، ایک حد، اور ایک انسانی چیک پوائنٹ۔ تینوں۔</div>
+
+    </div>
+    <div class="step" data-step="L4:Space it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Come back later</span><span class="ur ">بعد میں واپس</span></span>
+        <span class="step-time">7:30-8:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Next time you use an agent, count how many tries it takes.</div><div class="ur say">اگلی بار ایجنٹ چلائیں تو گنیں کہ کتنی کوششیں لگیں۔</div>
+
+    </div>
+  </div>
+  </div>
+</article>
+<article class="lesson" id="L5" data-lesson="L5">
+  <header class="lesson-head">
+    <span class="lesson-badge" aria-hidden="true">L5</span>
+    <h3 class="lesson-title"><span class="en ">When NOT to use an agent</span><span class="ur ">ایجنٹ کب نہیں استعمال کرنا چاہیے</span></h3>
+    <div class="lesson-meta"><span class="meta-pill"><span class="en ">7 min</span><span class="ur ">7 منٹ</span></span><span class="meta-pill"><span class="en ">workflow, agency</span><span class="ur ">ورک فلو، خود مختاری</span></span></div>
+  </header>
+  <div class="lesson-lock" hidden>
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+    <p class="lesson-lock-msg"><span class="en ">Finish Lesson 4 to open this lesson</span><span class="ur ">یہ سبق کھولنے کے لیے پہلے سبق 4 مکمل کریں</span></p>
+  </div>
+  <div class="lesson-steps">
+  <div class="steps">
+    <div class="step" data-step="L5:Hook">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Start</span><span class="ur ">شروع</span></span>
+        <span class="step-time">0:00-1:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">You would not build a robot to make one cup of tea.</div><div class="ur say">ایک کپ چائے بنانے کے لیے آپ روبوٹ تو نہیں بنائیں گے۔</div>
+
+    </div>
+    <div class="step" data-step="L5:Activate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Think back</span><span class="ur ">پہلے سوچیں</span></span>
+        <span class="step-time">1:00-2:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Some tasks you do the same way every day. What is cheaper for those: a fixed recipe, or a cook who makes it up?</div><div class="ur say">جو کام روز ایک ہی طرح ہوتا ہے، اس میں کیا سستا پڑے گا: پکی ترکیب، یا ایسا باورچی جو خود سوچے؟</div>
+
+    </div>
+    <div class="step" data-step="L5:Promise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">What you will learn</span><span class="ur ">آج کیا سیکھیں گے</span></span>
+        <span class="step-time">2:00-2:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">After this you will choose the simplest tool that works.</div><div class="ur say">اس کے بعد آپ وہ سب سے سادہ طریقہ چنیں گے جو کام کر جائے۔</div>
+
+    </div>
+    <div class="step" data-step="L5:Demonstrate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Watch this</span><span class="ur ">دیکھیں</span></span>
+        <span class="step-time">2:30-4:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Two cases. A: every month, take this exact bill format and enter the total. That is a workflow. B: find out why my shop's sales dropped last month. That is an agent.</div><div class="ur say">دو صورتیں۔ الف: ہر مہینے اسی بل کی شکل سے کل رقم لکھنا۔ یہ ورک فلو ہے۔ ب: پتا کرنا کہ پچھلے مہینے دکان کی فروخت کیوں کم ہو گئی۔ یہ ایجنٹ کا کام ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L5:Do it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Your turn</span><span class="ur ">اب آپ</span></span>
+        <span class="step-time">4:30-5:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Sort 3 tasks: workflow or agent?</div><div class="ur say">تین کام چھانٹ کر بتائیں: ورک فلو یا ایجنٹ؟</div>
+
+    </div>
+    <div class="step" data-step="L5:Check">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Quick check</span><span class="ur ">چھوٹا سوال</span></span>
+        <span class="step-time">5:30-6:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Agent is always better: true or false? False.</div><div class="ur say">ایجنٹ ہمیشہ بہتر ہوتا ہے: سچ یا جھوٹ؟ جھوٹ۔</div>
+
+    </div>
+    <div class="step" data-step="L5:Summarise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">In short</span><span class="ur ">خلاصہ</span></span>
+        <span class="step-time">6:00-6:30</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Use the smallest amount of agency that solves the problem.</div><div class="ur say">جتنی خود مختاری کام کے لیے ضروری ہو، اتنی ہی دیں۔</div>
+
+    </div>
+    <div class="step" data-step="L5:Space it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Come back later</span><span class="ur ">بعد میں واپس</span></span>
+        <span class="step-time">6:30-7:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">In 3 weeks, bring one task from your work and decide: recipe or cook?</div><div class="ur say">3 ہفتے بعد: اپنے کام کا ایک کام ساتھ لائیں، اور فیصلہ کریں: ترکیب یا باورچی؟</div>
+
+    </div>
+  </div>
+  </div>
+</article>
+      </section>
+      <section id="demos" data-reveal aria-labelledby="demos-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">03</span><h2 id="demos-title"><span class="en ">Try it</span><span class="ur ">کر کے دیکھیں</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<article class="card demo" id="D1">
+  <h3><span class="en ">A trace you can narrate</span><span class="ur ">ایک کام، قدم بہ قدم</span></h3>
+  
+  <ul class="demo-list"><li><span class="en ">1. Decide: I need a supplier list first.</span><span class="ur ">1. فیصلہ: پہلے سپلائرز کی فہرست چاہیے۔</span></li><li><span class="en ">2. Act: search_web(&quot;sugar suppliers Karachi&quot;).</span><span class="ur ">2. کام: search_web(&quot;sugar suppliers Karachi&quot;)۔</span></li><li><span class="en ">3. Observe: 10 results, some useless.</span><span class="ur ">3. نتیجہ: 10 نتائج، کچھ بیکار۔</span></li><li><span class="en ">4. Decide: I will open the 4 most relevant.</span><span class="ur ">4. فیصلہ: جو سب سے زیادہ کام کے لگیں، وہ 4 کھولتا ہوں۔</span></li><li><span class="en ">5. Act: open_page × 4.</span><span class="ur ">5. کام: open_page × 4۔</span></li><li><span class="en ">6. Observe: two pages have no price.</span><span class="ur ">6. نتیجہ: دو صفحوں پر قیمت نہیں ہے۔</span></li><li><span class="en ">7. Decide: I will search prices directly.</span><span class="ur ">7. فیصلہ: اب سیدھا قیمتیں سرچ کرتا ہوں۔</span></li><li><span class="en ">8. Act: search_web(&quot;sugar 50kg price Karachi&quot;).</span><span class="ur ">8. کام: search_web(&quot;sugar 50kg price Karachi&quot;)۔</span></li><li><span class="en ">9. Observe: prices found.</span><span class="ur ">9. نتیجہ: قیمتیں مل گئیں۔</span></li><li><span class="en ">10. Stop: enough data, make the table.</span><span class="ur ">10. رکنا: ڈیٹا کافی ہے، اب ٹیبل بنا لیں۔</span></li></ul>
+</article>
+<article class="card demo" id="D2">
+  <h3><span class="en ">Prompt to try with any assistant</span><span class="ur ">کسی بھی اسسٹنٹ کو بھیجنے والا پرامپٹ</span></h3>
+  
+  <ul class="demo-list"><li><span class="en ">Explain your own limits to me in one line each: what can you do in this app, and what can you only describe? Then give me one task you can actually finish, and one you cannot.</span><span class="ur ">یہ پرامپٹ بھیجیں: &quot;Explain your own limits to me in one line each: what can you do in this app, and what can you only describe? Then give me one task you can actually finish, and one you cannot.&quot; اس سے آپ کو پتا چل جائے گا کہ ایپ کر کیا سکتی ہے، اور کیا صرف بتا سکتی ہے۔</span></li></ul>
+</article>
+      </section>
+      <section id="misconceptions" data-reveal aria-labelledby="misconceptions-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">04</span><h2 id="misconceptions-title"><span class="en ">What people get wrong</span><span class="ur ">لوگ کیا غلط سمجھتے ہیں</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“The AI runs the code itself.”</span><span class="ur ">“AI خود کوڈ چلاتا ہے۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">No: the model requests, the harness executes.</span><span class="ur ">نہیں: ماڈل درخواست کرتا ہے، ہارنیس چلاتا ہے۔</span></p></div>
+  </div>
+
+</div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“More tools = smarter.”</span><span class="ur ">“زیادہ ٹولز = زیادہ سمجھدار۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">More tools also means more context, more confusion and more risk. Tool definitions cost tokens.</span><span class="ur ">زیادہ ٹولز کا مطلب زیادہ پس منظر، زیادہ الجھن اور زیادہ خطرہ بھی ہے۔ ٹول کی تعریفیں ٹوکن لیتی ہیں۔</span></p></div>
+  </div>
+
+</div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“The loop stops when the model feels done.”</span><span class="ur ">“لوپ تب رکتا ہے جب ماڈل کو لگے کہ ہو گیا۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">It stops on a condition: end turn, error, or a limit you set.</span><span class="ur ">یہ کسی شرط پر رکتا ہے: جواب مکمل، غلطی، یا آپ کی لگائی حد۔</span></p></div>
+  </div>
+
+</div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“An agent cannot make a silly mistake like a wrong phone number.”</span><span class="ur ">“ایجنٹ ایسی سادہ غلطی نہیں کر سکتا جیسے فون نمبر غلط لکھ دے۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">It can: arguments can be invalid or invented. That is why the app validates them.</span><span class="ur ">کر سکتا ہے: آرگیومنٹس غلط یا خود ساختہ ہو سکتے ہیں۔ اسی لیے ایپ انہیں جانچتی ہے۔</span></p></div>
+  </div>
+
+</div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“Agent is the modern way, workflow is old.”</span><span class="ur ">“ایجنٹ نیا دور ہے، ورک فلو پرانی بات۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">No: workflows are often more reliable for well-defined tasks.</span><span class="ur ">نہیں: جن کاموں کے قدم پکے ہوں، ان میں ورک فلو اکثر زیادہ بھروسے والا ہوتا ہے۔</span></p></div>
+  </div>
+
+</div>
+      </section>
+      <section id="practice" data-reveal aria-labelledby="practice-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">05</span><h2 id="practice-title"><span class="en ">Your task</span><span class="ur ">آپ کا کام</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+        <div class="note-card">
+          <p class="note-label"><span class="en ">Say it back</span><span class="ur ">ایک بار دہرائیں</span></p>
+          <div class="en ">On your phone, open any AI app that can search or act (or just a chat app), and: 1) Give it a small goal: &quot;Find two places near me that repair phones, with price if possible.&quot; 2) On paper, write the four beats as they happen (decide / act / observe / repeat). 3) At the end, write one line: where would I have wanted a brake? Send your 4-line trace to the cohort group.</div><div class="ur ">فون پر کوئی بھی AI ایپ کھولیں جو سرچ یا کام کر سکتی ہو (یا صرف چیٹ ایپ)، اور: 1) اسے چھوٹا سا مقصد دیں: &quot;میرے قریب فون مرمت کرنے کی دو جگہیں ڈھونڈیں، ممکن ہو تو قیمت کے ساتھ۔&quot; 2) کاغذ پر چار مرحلے لکھتے جائیں جیسے ہوں (فیصلہ / کام / نتیجہ دیکھیں / دہرائیں)۔ 3) آخر میں ایک لائن لکھیں: میں بریک کہاں لگانا چاہتا تھا؟ اپنا 4 لائن کا ریکارڈ کوہورٹ گروپ میں بھیجیں۔</div>
+        </div>
+      </section>
+      <section id="quiz-section" data-reveal aria-labelledby="quiz-section-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">06</span><h2 id="quiz-section-title"><span class="en ">Quiz</span><span class="ur ">کوئز</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<form id="quiz" data-module="C2">
+<fieldset class="card q" data-id="Q1" data-answer="b">
+  <legend><span class="en ">Put the loop in order:</span><span class="ur ">لوپ کو ترتیب دیں:</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a"><input type="radio" name="Q1" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">Act, decide, observe, repeat</span><span class="ur ">کام کریں، فیصلہ کریں، نتیجہ دیکھیں، دہرائیں</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b" data-correct="1"><input type="radio" name="Q1" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">Decide, act, observe, repeat</span><span class="ur ">فیصلہ کریں، کام کریں، نتیجہ دیکھیں، دہرائیں</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q1" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">Observe, decide, act, repeat</span><span class="ur ">نتیجہ دیکھیں، فیصلہ کریں، کام کریں، دہرائیں</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">The model chooses, the tool runs, the result comes back, and the model continues.</span><span class="ur ">ماڈل چنتا ہے، ٹول چلتا ہے، نتیجہ واپس آتا ہے، اور ماڈل آگے بڑھ جاتا ہے۔</span></p>
+</fieldset>
+<fieldset class="card q" data-id="Q2" data-answer="b">
+  <legend><span class="en ">Who executes a tool call?</span><span class="ur ">ٹول کال کون چلاتا ہے؟</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a"><input type="radio" name="Q2" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">The model</span><span class="ur ">ماڈل</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b" data-correct="1"><input type="radio" name="Q2" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">The application or harness around the model</span><span class="ur ">ماڈل کے گرد والی ایپ یا ہارنیس</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q2" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">The phone keyboard</span><span class="ur ">فون کا کی بورڈ</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">The model only emits a request; it never executes anything on its own.</span><span class="ur ">ماڈل صرف درخواست دیتا ہے؛ خود کچھ نہیں چلاتا۔</span></p>
+</fieldset>
+<fieldset class="card q" data-id="Q3" data-answer="b">
+  <legend><span class="en ">The model returns send_email with no email address. What should the app do?</span><span class="ur ">ماڈل نے send_email کا کہا مگر ای میل ایڈریس نہیں دیا۔ ایپ کو کیا کرنا چاہیے؟</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a"><input type="radio" name="Q3" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">Send it anyway</span><span class="ur ">جیسے ہے ویسے بھیج دے</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b" data-correct="1"><input type="radio" name="Q3" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">Validate the arguments and refuse, or ask for the missing value</span><span class="ur ">آرگیومنٹس جانچے اور انکار کر دے، یا جو قیمت نہیں ملی وہ پوچھ لے</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q3" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">Blame the user</span><span class="ur ">صارف کو الزام دے</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">Model output can be invalid or hallucinated; the app checks it.</span><span class="ur ">ماڈل کا جواب غلط یا خود ساختہ ہو سکتا ہے؛ ایپ اسے جانچ لیتی ہے۔</span></p>
+</fieldset>
+<fieldset class="card q" data-id="Q4" data-answer="a">
+  <legend><span class="en ">A task has exactly 5 fixed steps every time. Workflow or agent?</span><span class="ur ">ایک کام ہر بار بالکل 5 مقررہ قدموں میں ہوتا ہے۔ ورک فلو یا ایجنٹ؟</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a" data-correct="1"><input type="radio" name="Q4" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">Workflow</span><span class="ur ">ورک فلو</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b"><input type="radio" name="Q4" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">Agent</span><span class="ur ">ایجنٹ</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q4" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">Neither</span><span class="ur ">کوئی بھی نہیں</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">A predefined path is more predictable and cheaper when the steps are known.</span><span class="ur ">جب قدم پکے ہوں، تو مقررہ راستہ زیادہ بھروسے والا اور سستا ہوتا ہے۔</span></p>
+</fieldset>
+<fieldset class="card q" data-id="Q5" data-answer="a">
+  <legend><span class="en ">What is a stop condition?</span><span class="ur ">رکنے کی شرط کیا ہے؟</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a" data-correct="1"><input type="radio" name="Q5" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">A rule that ends the loop, like done, failed, max 10 steps or ask the human</span><span class="ur ">وہ اصول جو لوپ ختم کر دے، جیسے ہو گیا، ناکام، زیادہ سے زیادہ 10 قدم، یا انسان سے پوچھ لینا</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b"><input type="radio" name="Q5" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">The button that starts the agent</span><span class="ur ">وہ بٹن جو ایجنٹ کو شروع کرتا ہے</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q5" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">The model's mood</span><span class="ur ">ماڈل کا موڈ</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">Without one, an agent can repeat and spend tokens and time.</span><span class="ur ">اس کے بغیر ایجنٹ دہراتا رہ سکتا ہے، اور ٹوکن اور وقت ضائع کر سکتا ہے۔</span></p>
+</fieldset>
+<button type="submit" class="primary"><span class="en ">Check my answers</span><span class="ur ">میرے جواب چیک کریں</span></button>
+</form>
+      </section>
+      <section id="review" data-reveal aria-labelledby="review-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">07</span><h2 id="review-title"><span class="en ">Come back to this</span><span class="ur ">اس پر واپس آئیں</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<div class="reminder">
+  <span class="reminder-mark" aria-hidden="true">3d</span>
+  <div>
+    <p class="note-label"><span class="en ">after 3 days</span><span class="ur ">3 دن بعد</span></p>
+    <div class="en ">Do the practice task again with a different goal. Say the four beats out loud before each step.</div><div class="ur ">وہی مشق دوبارہ کریں، مگر کوئی دوسرا مقصد لے کر۔ ہر قدم سے پہلے چاروں مرحلے زور سے کہیں۔</div>
+  </div>
+</div>
+<div class="reminder">
+  <span class="reminder-mark" aria-hidden="true">3w</span>
+  <div>
+    <p class="note-label"><span class="en ">after 3 weeks</span><span class="ur ">3 ہفتے بعد</span></p>
+    <div class="en ">Explain the loop to a family member using the washing-dishes analogy. Then list 3 tasks where you would prefer a workflow, and 1 where you would want an agent.</div><div class="ur ">برتن دھونے کی مثال سے گھر کے کسی فرد کو لوپ سمجھا دیں۔ پھر 3 ایسے کام لکھیں جن میں آپ ورک فلو چاہیں گے، اور 1 جس میں ایجنٹ۔</div>
+  </div>
+</div>
+      </section>
+    </div>
+  </div>
+</main>
+<script src="/ai-for-everyone/assets/app.js"></script>
+</body>
+</html>

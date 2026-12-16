@@ -1,0 +1,630 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>try{var l=localStorage.getItem("aife:lang");if(l==="en"||l==="ur"){document.documentElement.lang=l;document.documentElement.dir=(l==="ur"?"rtl":"ltr");}}catch(e){}</script>
+<title data-en="Jargon 1: Model, App, Prompt, Token, Context, Memory" data-ur="ٹیکنیکل الفاظ 1: ماڈل، ایپ، پرامپٹ، ٹوکن، پس منظر، میموری">ٹیکنیکل الفاظ 1: ماڈل، ایپ، پرامپٹ، ٹوکن، پس منظر، میموری</title>
+<meta name="theme-color" content="#F7F1E3">
+<link rel="preload" href="/ai-for-everyone/assets/fonts/Manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ai-for-everyone/assets/app.css">
+<link rel="manifest" href="/ai-for-everyone/manifest.webmanifest">
+</head>
+<body class="lang-ur student" data-tenant="default" data-base="/ai-for-everyone/" data-public="1" data-module="B8">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <nav class="pill-nav" aria-label="Main">
+    <a class="brand" href="/ai-for-everyone/">
+      <span class="brand-name" data-brand>AI for Everyone</span>
+      <span class="brand-ur" lang="ur" dir="rtl">سب کے لیے AI</span>
+    </a>
+    <div class="nav-tools">
+      <button id="lang-toggle" type="button" aria-label="Switch language">
+        <span class="lang-opt lang-en-opt">English</span><span class="lang-opt lang-ur-opt" lang="ur" dir="rtl">اردو</span>
+      </button>
+    </div>
+  </nav>
+</header>
+<main class="student" id="main">
+  <section class="hero" data-reveal aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="en ">B8 · 34 min · Cycle B</span><span class="ur ">B8 · 34 منٹ · سائیکل B</span></p>
+      <h1 class="hero-title" id="hero-title"><span class="en ">Jargon 1: Model, App, Prompt, Token, Context, Memory</span><span class="ur ">ٹیکنیکل الفاظ 1: ماڈل، ایپ، پرامپٹ، ٹوکن، پس منظر، میموری</span></h1>
+      <p class="hero-ur" lang="ur" dir="rtl">ٹیکنیکل الفاظ 1: ماڈل، ایپ، پرامپٹ، ٹوکن، پس منظر، میموری</p>
+      <div class="progress-wrap">
+        <div class="progress-meta"><span class="label"><span class="en ">Progress</span><span class="ur ">پیش رفت</span></span><span class="count" id="progress-count"><span class="en">0 of 24 steps</span><span class="ur">24 میں سے 0 قدم</span></span></div>
+        <div class="progress" role="progressbar" aria-label="0 of 24 steps" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0"><div class="bar" id="bar"></div></div>
+      </div>
+      <div class="hero-actions">
+        <a class="continue" href="#lessons"><span class="en ">Continue lesson 1</span><span class="ur ">پہلا سبق جاری رکھیں</span>          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <span class="hero-note"><span class="en ">Your progress is saved on this device.</span><span class="ur ">آپ کی پیش رفت اسی ڈیوائس پر محفوظ رہتی ہے۔</span></span>
+      </div>
+    </div>
+    <figure class="plate video-plate">
+    <div class="plate-frame video-frame">
+      <div class="video-placeholder">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.4"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>
+        <p class="video-soon"><span class="en ">Intro video coming soon</span><span class="ur ">تعارفی ویڈیو جلد آ رہی ہے</span></p>
+      </div>
+    </div>
+    <figcaption><span class="plate-caption"><span class="en ">Intro video</span><span class="ur ">تعارفی ویڈیو</span></span><span class="plate-no">B8</span></figcaption>
+</figure>
+  </section>
+  <div class="layout">
+    <aside class="toc" aria-label="On this page">
+  <p class="toc-title"><span class="en ">On this page</span><span class="ur ">اس صفحے پر</span></p>
+  <ol><li><a href="#jargon"><span class="n">01</span><span class="en ">Words you will meet</span><span class="ur ">یہ لفظ آپ کو ملیں گے</span></a></li><li><a href="#lessons"><span class="n">02</span><span class="en ">Lessons</span><span class="ur ">اسباق</span></a></li><li><a href="#demos"><span class="n">03</span><span class="en ">Try it</span><span class="ur ">کر کے دیکھیں</span></a></li><li><a href="#misconceptions"><span class="n">04</span><span class="en ">What people get wrong</span><span class="ur ">لوگ کیا غلط سمجھتے ہیں</span></a></li><li><a href="#practice"><span class="n">05</span><span class="en ">Your task</span><span class="ur ">آپ کا کام</span></a></li><li><a href="#quiz-section"><span class="n">06</span><span class="en ">Quiz</span><span class="ur ">کوئز</span></a></li><li><a href="#review"><span class="n">07</span><span class="en ">Come back to this</span><span class="ur ">اس پر واپس آئیں</span></a></li></ol>
+</aside>
+    <div class="content">
+      <section id="jargon" data-reveal aria-labelledby="jargon-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">01</span><h2 id="jargon-title"><span class="en ">Words you will meet</span><span class="ur ">یہ لفظ آپ کو ملیں گے</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+        <div class="words">
+<article class="card term">
+  <span class="word-index">Word 01</span>
+  <h3><span class="en ">Model</span><span class="ur ">ماڈل</span></h3>
+  <div class="en plain">The trained engine that generates answers.</div><div class="ur plain">وہ انجن جسے سکھایا گیا ہے، وہی جواب بنا دیتا ہے۔</div>
+  <p class="analogy"><span class="en ">The engine of a car.</span><span class="ur ">گاڑی کا انجن سمجھیں۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 02</span>
+  <h3><span class="en ">App</span><span class="ur ">ایپ</span></h3>
+  <div class="en plain">The product you open and tap.</div><div class="ur plain">وہ پروڈکٹ جو آپ کھولتے ہیں اور اس کے بٹن دباتے ہیں۔</div>
+  <p class="analogy"><span class="en ">The car body, dashboard, and keys.</span><span class="ur ">گاڑی کا ڈھانچہ، ڈیش بورڈ اور چابیاں، یہ سب۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 03</span>
+  <h3><span class="en ">Prompt</span><span class="ur ">پرامپٹ</span></h3>
+  <div class="en plain">What you send: question, instruction, file, voice.</div><div class="ur plain">جو آپ بھیجتے ہیں: سوال، ہدایت، فائل یا آواز۔</div>
+  <p class="analogy"><span class="en ">Order given to a waiter.</span><span class="ur ">ویٹر کو دیا ہوا آرڈر سمجھیں۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 04</span>
+  <h3><span class="en ">Token</span><span class="ur ">ٹوکن</span></h3>
+  <div class="en plain">A small piece of text the model counts.</div><div class="ur plain">متن کا چھوٹا سا ٹکڑا، جو ماڈل گنتا ہے۔</div>
+  <p class="analogy"><span class="en ">Beads on a string, not whole words.</span><span class="ur ">مالا کے دانے جیسے، پورے لفظ نہیں۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 05</span>
+  <h3><span class="en ">Context window</span><span class="ur ">پس منظر ونڈو (کانٹیکسٹ)</span></h3>
+  <div class="en plain">All text the model can see in one conversation, including its reply.</div><div class="ur plain">ایک گفتگو میں ماڈل کے سامنے جو کچھ ہوتا ہے، وہ سارا متن، اس کا اپنا جواب بھی شامل۔</div>
+  <p class="analogy"><span class="en ">Your desk: only what fits on it.</span><span class="ur ">آپ کی میز سمجھیں: جتنا اس پر آ جائے، اتنا ہی۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 06</span>
+  <h3><span class="en ">Training</span><span class="ur ">ٹریننگ</span></h3>
+  <div class="en plain">Learning from huge amounts of text before release.</div><div class="ur plain">ریلیز سے پہلے بہت سا متن دیکھ کر سیکھنا۔</div>
+  <p class="analogy"><span class="en ">Years of schooling.</span><span class="ur ">برسوں کی اسکول کی پڑھائی سمجھیں۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 07</span>
+  <h3><span class="en ">Memory</span><span class="ur ">میموری</span></h3>
+  <div class="en plain">Saved details from past chats, shown later.</div><div class="ur plain">پرانی چیٹس کی سیو شدہ تفصیلیں، جو ایپ بعد میں آپ کو دکھا دیتی ہے۔</div>
+  <p class="analogy"><span class="en ">A notebook kept between classes.</span><span class="ur ">کلاسوں کے بیچ رکھی ہوئی کاپی سمجھیں۔</span></p>
+
+</article>
+        </div>
+      </section>
+      <section id="lessons" data-reveal aria-labelledby="lessons-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">02</span><h2 id="lessons-title"><span class="en ">Lessons</span><span class="ur ">اسباق</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<article class="lesson" id="L1" data-lesson="L1">
+  <header class="lesson-head">
+    <span class="lesson-badge" aria-hidden="true">L1</span>
+    <h3 class="lesson-title"><span class="en ">Model and app: the engine and the car</span><span class="ur ">ماڈل اور ایپ: انجن اور گاڑی والی بات</span></h3>
+    <div class="lesson-meta"><span class="meta-pill"><span class="en ">11 min</span><span class="ur ">11 منٹ</span></span><span class="meta-pill"><span class="en ">model, app</span><span class="ur ">ماڈل، ایپ</span></span></div>
+  </header>
+  <div class="lesson-steps">
+  <div class="steps">
+    <div class="step" data-step="L1:Hook">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Start</span><span class="ur ">شروع</span></span>
+        <span class="step-time">0:00-1:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Two quick questions from B7: which tool for your own file? What is the first question in the decision tree? Now: same app, two phones, different quality of answers. Why?</div><div class="ur say">B7 سے دو چھوٹے سوال: اپنی فائل کے لیے کون سا ٹول؟ اور فیصلے کے درخت کا پہلا سوال کیا تھا؟ اب یہ دیکھیں: ایک ہی ایپ، دو فون، پر جوابوں کا معیار الگ۔ ایسا کیوں؟</div>
+
+    </div>
+    <div class="step" data-step="L1:Activate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Think back</span><span class="ur ">پہلے سوچیں</span></span>
+        <span class="step-time">1:00-2:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">You already know a car: the engine is inside, the body is outside. You say &quot;Corolla&quot;, not &quot;engine&quot;.</div><div class="ur say">گاڑی تو آپ پہلے سے جانتے ہیں: انجن اندر، ڈھانچہ باہر۔ آپ کرولا کہتے ہیں، انجن نہیں۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Promise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">What you will learn</span><span class="ur ">آج کیا سیکھیں گے</span></span>
+        <span class="step-time">2:00-3:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">By the end you can say what an app is and what a model is.</div><div class="ur say">آخر تک آپ بتا لیں گے: ایپ کیا ہے اور ماڈل کیا۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Demonstrate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Watch this</span><span class="ur ">دیکھیں</span></span>
+        <span class="step-time">3:00-6:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">On screen, label two things. App: the icon, the screen, the buttons, the memory settings. Model: the part that writes the answer. One app can use different models, and the app can change while the model inside changes too.</div><div class="ur say">اسکرین پر دو چیزوں پر نشان لگائیں۔ ایپ: آئیکن، اسکرین، بٹن، میموری کی سیٹنگز۔ ماڈل: وہ حصہ جو جواب لکھتا ہے۔ ایک ایپ مختلف ماڈل چلا سکتی ہے۔ ایپ کا روپ بدلتا رہتا ہے، اور اندر کا ماڈل بھی بدل جاتا ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Do it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Your turn</span><span class="ur ">اب آپ</span></span>
+        <span class="step-time">6:00-8:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Open any AI app. Point to one thing that is the app (a button) and one thing that is the model's work (the answer text).</div><div class="ur say">کوئی بھی AI ایپ کھولیں۔ ایک چیز ایپ کی طرف اشارہ کریں (کوئی بٹن)، اور ایک چیز ماڈل کے کام کی طرف (جواب کا متن)۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Check">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Quick check</span><span class="ur ">چھوٹا سوال</span></span>
+        <span class="step-time">8:00-9:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Is ChatGPT an app or a model? It is an app, and the thing inside it is a model. Fill in the blank: GPT is a ___.</div><div class="ur say">ChatGPT ایپ ہے یا ماڈل؟ یہ ایپ ہے۔ اب خالی جگہ بھریں: GPT ایک ___ ہے۔ جواب: ماڈل۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Summarise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">In short</span><span class="ur ">خلاصہ</span></span>
+        <span class="step-time">9:00-10:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">You touch the app, and the model writes the answer inside it. One app can use different models.</div><div class="ur say">ایپ آپ چھوتے ہیں، ماڈل جواب لکھتا ہے۔ اور ایک ایپ مختلف ماڈل بھی چلا سکتی ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Space it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Come back later</span><span class="ur ">بعد میں واپس</span></span>
+        <span class="step-time">10:00-11:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">In 3 days, ask someone: &quot;Which model does your app use?&quot; See what they say.</div><div class="ur say">3 دن بعد کسی سے پوچھیں: آپ کی ایپ کون سا ماڈل چلاتی ہے؟ دیکھیں وہ کیا جواب دیتے ہیں۔</div>
+
+    </div>
+  </div>
+  </div>
+</article>
+<article class="lesson" id="L2" data-lesson="L2">
+  <header class="lesson-head">
+    <span class="lesson-badge" aria-hidden="true">L2</span>
+    <h3 class="lesson-title"><span class="en ">Prompt and token: an order and beads</span><span class="ur ">پرامپٹ اور ٹوکن: آرڈر اور دانے</span></h3>
+    <div class="lesson-meta"><span class="meta-pill"><span class="en ">12 min</span><span class="ur ">12 منٹ</span></span><span class="meta-pill"><span class="en ">prompt, token</span><span class="ur ">پرامپٹ، ٹوکن</span></span></div>
+  </header>
+  <div class="lesson-lock" hidden>
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+    <p class="lesson-lock-msg"><span class="en ">Finish Lesson 1 to open this lesson</span><span class="ur ">یہ سبق کھولنے کے لیے پہلے سبق 1 مکمل کریں</span></p>
+  </div>
+  <div class="lesson-steps">
+  <div class="steps">
+    <div class="step" data-step="L2:Hook">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Start</span><span class="ur ">شروع</span></span>
+        <span class="step-time">0:00-1:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">I sent two prompts: a vague one and a specific one. Both got answers, but one answer was useless.</div><div class="ur say">دو پرامپٹ بھیجے: ایک &quot;میری دکان کے بارے میں کچھ لکھو&quot;، دوسرا تفصیلی۔ دونوں کا جواب آیا، پر ایک بیکار تھا۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Activate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Think back</span><span class="ur ">پہلے سوچیں</span></span>
+        <span class="step-time">1:00-2:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">You already give a tailor more than &quot;make something&quot;: size, colour, occasion.</div><div class="ur say">درزی کو آپ صرف &quot;کچھ بنا دو&quot; نہیں کہتے: ناپ، رنگ، موقع، سب بتاتے ہیں۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Promise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">What you will learn</span><span class="ur ">آج کیا سیکھیں گے</span></span>
+        <span class="step-time">2:00-3:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">By the end you can turn a weak prompt into a clear one, and explain what a token count means.</div><div class="ur say">آخر تک آپ کمزور پرامپٹ کو صاف پرامپٹ بنا لیں گے، اور ٹوکن کی گنتی کا مطلب بھی سمجھا دیں گے۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Demonstrate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Watch this</span><span class="ur ">دیکھیں</span></span>
+        <span class="step-time">3:00-6:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Type &quot;Assalam o Alaikum, shop&quot; into a tokenizer. Point at the pieces: a word can break into more than one token. A token is not a word and not a letter. Then rewrite the prompt with four parts: role, task, details, format.</div><div class="ur say">ٹوکنائزر میں السلام علیکم، دکان لکھیں۔ اب ٹکڑوں کی طرف اشارہ کریں: ایک لفظ کئی ٹوکن میں ٹوٹ سکتا ہے۔ یعنی ٹوکن نہ پورا لفظ ہے نہ حرف۔ پھر پرامپٹ چار حصوں میں دوبارہ لکھیں: کردار، کام، تفصیل، فارمیٹ۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Do it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Your turn</span><span class="ur ">اب آپ</span></span>
+        <span class="step-time">6:00-9:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Take a prompt you used before. Add who it is for, what you want, and how long it should be.</div><div class="ur say">پہلے والا کوئی پرامپٹ لیں۔ اس میں شامل کریں: کس کے لیے ہے، آپ کیا چاہتے ہیں، اور کتنا لمبا ہو۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Check">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Quick check</span><span class="ur ">چھوٹا سوال</span></span>
+        <span class="step-time">9:00-10:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Is one token one word? No. One token can be a piece of a word, a whole word, or punctuation.</div><div class="ur say">کیا ایک ٹوکن ایک لفظ ہوتا ہے؟ نہیں۔ ٹوکن لفظ کا حصہ بھی ہو سکتا ہے، پورا لفظ بھی، یا کوئی نشان بھی۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Summarise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">In short</span><span class="ur ">خلاصہ</span></span>
+        <span class="step-time">10:00-11:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Your prompt is the order, and the token is how the model counts it. A clear order gets a better answer.</div><div class="ur say">پرامپٹ آپ کا آرڈر ہے، اور ٹوکن وہ گنتی جو ماڈل کرتا ہے۔ آرڈر صاف ہو تو جواب بھی بہتر۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Space it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Come back later</span><span class="ur ">بعد میں واپس</span></span>
+        <span class="step-time">11:00-12:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">In 3 days, rewrite one old prompt and compare the two answers.</div><div class="ur say">3 دن بعد ایک پرانا پرامپٹ دوبارہ لکھیں اور دونوں جواب آمنے سامنے رکھ کر دیکھیں۔</div>
+
+    </div>
+  </div>
+  </div>
+</article>
+<article class="lesson" id="L3" data-lesson="L3">
+  <header class="lesson-head">
+    <span class="lesson-badge" aria-hidden="true">L3</span>
+    <h3 class="lesson-title"><span class="en ">Context window and memory: a desk and a notebook</span><span class="ur ">پس منظر ونڈو اور میموری: میز اور کاپی</span></h3>
+    <div class="lesson-meta"><span class="meta-pill"><span class="en ">11 min</span><span class="ur ">11 منٹ</span></span><span class="meta-pill"><span class="en ">context window, memory</span><span class="ur ">پس منظر ونڈو، میموری</span></span></div>
+  </header>
+  <div class="lesson-lock" hidden>
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+    <p class="lesson-lock-msg"><span class="en ">Finish Lesson 2 to open this lesson</span><span class="ur ">یہ سبق کھولنے کے لیے پہلے سبق 2 مکمل کریں</span></p>
+  </div>
+  <div class="lesson-steps">
+  <div class="steps">
+    <div class="step" data-step="L3:Hook">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Start</span><span class="ur ">شروع</span></span>
+        <span class="step-time">0:00-1:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">The screen says &quot;This conversation is too long&quot;. Why did the error come?</div><div class="ur say">اسکرین پر لکھا ہے: یہ گفتگو بہت لمبی ہو گئی۔ یہ ایرر کیوں آیا؟</div>
+
+    </div>
+    <div class="step" data-step="L3:Activate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Think back</span><span class="ur ">پہلے سوچیں</span></span>
+        <span class="step-time">1:00-2:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Your desk has a fixed space. Too many papers and nothing fits. Old papers can go into a notebook instead.</div><div class="ur say">آپ کی میز پر جگہ محدود ہے۔ کاغذ زیادہ ہو جائیں تو کچھ نہیں سماتا۔ پرانے کاغذ کاپی میں رکھ سکتے ہیں۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Promise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">What you will learn</span><span class="ur ">آج کیا سیکھیں گے</span></span>
+        <span class="step-time">2:00-3:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">By the end you can explain how much an AI can keep in front of it, and what it cannot.</div><div class="ur say">آخر تک آپ سمجھا دیں گے کہ AI کتنا سامنے رکھ سکتا ہے، اور کیا نہیں۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Demonstrate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Watch this</span><span class="ur ">دیکھیں</span></span>
+        <span class="step-time">3:00-6:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Draw a desk on screen. The current chat is on the desk. Past chats are in a notebook, which is memory. The library behind is training. Desk is context, notebook is memory, library is training. Reading a notebook does not rewrite the library.</div><div class="ur say">اسکرین پر ایک میز بنائیں۔ موجودہ چیٹ میز پر ہے، اور پرانی چیٹس کاپی میں، وہی میموری ہے۔ پیچھے کی لائبریری ٹریننگ ہے۔ یعنی میز پس منظر، کاپی میموری، اور لائبریری ٹریننگ۔ کاپی پڑھنے سے لائبریری نہیں بدلتی۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Do it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Your turn</span><span class="ur ">اب آپ</span></span>
+        <span class="step-time">6:00-8:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Start a new chat and ask: &quot;Do you remember what we discussed yesterday?&quot; Then try the same question in a chat with memory on, or off, or watch the demo.</div><div class="ur say">نئی چیٹ کھولیں اور پوچھیں: آپ کو یاد ہے، کل ہم نے کیا بات کی تھی؟ پھر وہی سوال میموری آن یا آف والی چیٹ میں کریں، یا ڈیمو دیکھ لیں۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Check">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Quick check</span><span class="ur ">چھوٹا سوال</span></span>
+        <span class="step-time">8:00-9:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Memory does not train the model. Memory is context the app saved and shows later, and training is what changes the model itself.</div><div class="ur say">کیا میموری ماڈل کو ٹرین کرتی ہے؟ نہیں۔ میموری سیو شدہ پس منظر ہے، جو ایپ بعد میں دکھاتی ہے۔ ٹریننگ خود ماڈل کو بدلتی ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Summarise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">In short</span><span class="ur ">خلاصہ</span></span>
+        <span class="step-time">9:00-10:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Context: what fits in front of the model now. Memory: what the app saved. Training: what the model learned before release.</div><div class="ur say">پس منظر: جو ابھی ماڈل کے سامنے ہے۔ میموری: جو ایپ نے سیو کر رکھا ہے۔ ٹریننگ: جو ماڈل نے ریلیز سے پہلے سیکھا تھا۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Space it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Come back later</span><span class="ur ">بعد میں واپس</span></span>
+        <span class="step-time">10:00-11:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">In 3 weeks, explain desk, notebook and library to a family member.</div><div class="ur say">3 ہفتے بعد گھر میں کسی کو میز، کاپی اور لائبریری کا مطلب سمجھائیں۔</div>
+
+    </div>
+  </div>
+  </div>
+</article>
+      </section>
+      <section id="demos" data-reveal aria-labelledby="demos-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">03</span><h2 id="demos-title"><span class="en ">Try it</span><span class="ur ">کر کے دیکھیں</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<article class="card demo" id="D1">
+  <h3><span class="en ">Prompt makeover</span><span class="ur ">پرامپٹ کا نیا روپ</span></h3>
+  
+  <ul class="demo-list"><li><span class="en ">Weak prompt: &quot;Write something for my shop.&quot; It has no audience, no format and no length.</span><span class="ur ">کمزور پرامپٹ: میری دکان کے لیے کچھ لکھو۔ اس میں یہ بھی نہیں کہ کس کے لیے ہے، کس شکل میں، اور کتنا لمبا۔</span></li><li><span class="en ">Better prompt: &quot;You are helping a small shop owner in Hyderabad, Pakistan. Write 3 short WhatsApp status lines (Urdu in Roman script, warm tone) for a mobile-accessories shop offering 20% off on chargers this Friday. Keep each line under 15 words.&quot;</span><span class="ur ">بہتر پرامپٹ: آپ حیدرآباد، پاکستان کے ایک چھوٹے دکاندار کی مدد کر رہے ہیں۔ موبائل لوازمات بیچنے والی دکان کے لیے 3 چھوٹی واٹس ایپ اسٹیٹس لائنیں لکھیں (اردو رومن میں، گرم لہجے میں)۔ اس جمعہ چارجرز پر 20% رعایت ہے۔ ہر لائن 15 لفظ سے کم رکھیں۔</span></li><li><span class="en ">What changed: role, place, task, format, tone, and a limit.</span><span class="ur ">دیکھیں کیا بدلا: کردار، جگہ، کام، شکل، لہجہ، اور ایک حد۔</span></li></ul>
+</article>
+<article class="card demo" id="D2">
+  <h3><span class="en ">Token demo</span><span class="ur ">ٹوکن کا ڈیمو</span></h3>
+  
+  <ul class="demo-list"><li><span class="en ">Type a phone number, an Urdu sentence and an English sentence into the tokenizer. Ask which one used more tokens. Do not memorise numbers. Notice that the pieces differ.</span><span class="ur ">ٹوکنائزر میں فون نمبر، ایک اردو جملہ اور ایک انگریزی جملہ لکھیں۔ اب پوچھیں: کس نے زیادہ ٹوکن لیے؟ نمبر یاد نہ کریں، بس یہ دیکھیں کہ ٹکڑے الگ الگ ہوتے ہیں۔</span></li></ul>
+</article>
+<article class="card demo" id="D3">
+  <h3><span class="en ">Context demo</span><span class="ur ">پس منظر کا ڈیمو</span></h3>
+  
+  <ul class="demo-list"><li><span class="en ">Paste 2 pages and ask for 3 bullets. Then paste 30 pages and watch for the &quot;too long&quot; message or a slower answer. In a new chat, ask the same 3-bullet question about only the first page. Notice the difference.</span><span class="ur ">2 صفحے پیسٹ کریں اور 3 پوائنٹس مانگیں۔ پھر 30 صفحے پیسٹ کریں اور بہت لمبا والا پیغام یا سست جواب دیکھیں۔ اب نئی چیٹ میں صرف پہلے صفحے کے بارے میں وہی 3 پوائنٹس پوچھیں۔ فرق خود دیکھ لیں۔</span></li></ul>
+</article>
+      </section>
+      <section id="misconceptions" data-reveal aria-labelledby="misconceptions-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">04</span><h2 id="misconceptions-title"><span class="en ">What people get wrong</span><span class="ur ">لوگ کیا غلط سمجھتے ہیں</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“The app and the model are the same thing.”</span><span class="ur ">“ایپ اور ماڈل تو ایک ہی چیز ہیں۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">One app can switch models; the app is the wrapper.</span><span class="ur ">ایک ایپ ماڈل بدل سکتی ہے، ایپ تو اوپر کا خول ہے۔</span></p></div>
+  </div>
+
+</div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“One token = one word.”</span><span class="ur ">“ایک ٹوکن = ایک لفظ۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">A token can be part of a word, a whole word, or punctuation.</span><span class="ur ">ٹوکن لفظ کا حصہ بھی ہو سکتا ہے، پورا لفظ بھی، یا کوئی نشان بھی۔</span></p></div>
+  </div>
+
+</div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“A bigger context window means it remembers everything forever.”</span><span class="ur ">“بڑی پس منظر ونڈو کا مطلب: سب کچھ ہمیشہ یاد رہے گا۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">It means more fits in this conversation.</span><span class="ur ">مطلب اس ایک گفتگو میں زیادہ سما سکتا ہے۔</span></p></div>
+  </div>
+
+</div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“When it remembers my name, it has learned my name.”</span><span class="ur ">“وہ میرا نام یاد رکھتا ہے، مطلب اس نے میرا نام سیکھ لیا ہے۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">That is memory, not training.</span><span class="ur ">یہ میموری ہے، ٹریننگ نہیں۔</span></p></div>
+  </div>
+
+</div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“More tokens is always better.”</span><span class="ur ">“زیادہ ٹوکن ہمیشہ بہتر ہوتا ہے۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">Long context costs more and can bury the important part; keep it focused.</span><span class="ur ">لمبا پس منظر مہنگا پڑتا ہے اور اہم بات دبا دیتا ہے، اس لیے اسے ایک بات پر رکھیں۔</span></p></div>
+  </div>
+
+</div>
+      </section>
+      <section id="practice" data-reveal aria-labelledby="practice-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">05</span><h2 id="practice-title"><span class="en ">Your task</span><span class="ur ">آپ کا کام</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+        <div class="note-card">
+          <p class="note-label"><span class="en ">Say it back</span><span class="ur ">ایک بار دہرائیں</span></p>
+          <div class="en ">On your own phone: take one question you asked an AI before. Rewrite it as a clear prompt (who + what + how + format). Send both versions to the group and say which answer was better. Then in a new chat, ask it your name and see whether it can tell you without memory.</div><div class="ur ">اپنے فون پر: پہلے پوچھا ہوا کوئی ایک سوال لیں۔ اسے صاف پرامپٹ میں دوبارہ لکھیں (کون + کیا + کیسے + شکل)۔ دونوں ورژن گروپ میں بھیجیں اور بتائیں کون سا جواب بہتر تھا۔ پھر نئی چیٹ میں اپنا نام پوچھیں اور دیکھیں: میموری کے بغیر وہ جانتا ہے یا نہیں؟</div>
+        </div>
+      </section>
+      <section id="quiz-section" data-reveal aria-labelledby="quiz-section-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">06</span><h2 id="quiz-section-title"><span class="en ">Quiz</span><span class="ur ">کوئز</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<form id="quiz" data-module="B8">
+<fieldset class="card q" data-id="Q1" data-answer="b">
+  <legend><span class="en ">An app is the ___; the model is the ___.</span><span class="ur ">ایپ ___ ہے؛ ماڈل ___ ہے۔</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a"><input type="radio" name="Q1" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">engine / product</span><span class="ur ">انجن / پروڈکٹ</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b" data-correct="1"><input type="radio" name="Q1" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">product / engine</span><span class="ur ">پروڈکٹ / انجن</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q1" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">screen / internet</span><span class="ur ">اسکرین / انٹرنیٹ</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">The app is what you open; the model generates the answer.</span><span class="ur ">ایپ وہ ہے جو آپ کھولتے ہیں، جواب ماڈل بناتا ہے۔</span></p>
+</fieldset>
+<fieldset class="card q" data-id="Q2" data-answer="a">
+  <legend><span class="en ">What is a prompt?</span><span class="ur ">پرامپٹ کیا ہے؟</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a" data-correct="1"><input type="radio" name="Q2" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">The input you send</span><span class="ur ">وہ ان پٹ جو آپ بھیجتے ہیں</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b"><input type="radio" name="Q2" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">The answer the model gives</span><span class="ur ">جو جواب ماڈل واپس دیتا ہے</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q2" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">The app's menu</span><span class="ur ">ایپ کا مینو</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">A prompt can be a question, an instruction, a file, or voice.</span><span class="ur ">پرامپٹ سوال بھی ہو سکتا ہے، ہدایت بھی، فائل بھی، یا آواز بھی۔</span></p>
+</fieldset>
+<fieldset class="card q" data-id="Q3" data-answer="b">
+  <legend><span class="en ">Is a token a whole word?</span><span class="ur ">کیا ٹوکن پورا لفظ ہوتا ہے؟</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a"><input type="radio" name="Q3" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">Yes, always</span><span class="ur ">ہاں، ہمیشہ</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b" data-correct="1"><input type="radio" name="Q3" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">No, it can be a piece of a word or punctuation</span><span class="ur ">نہیں، لفظ کا حصہ بھی ہو سکتا ہے یا کوئی نشان۔</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q3" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">Only in Urdu</span><span class="ur ">صرف اردو میں</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">A token is a small piece of text, not always a word.</span><span class="ur ">ٹوکن متن کا چھوٹا سا ٹکڑا ہے، ہمیشہ لفظ نہیں ہوتا۔</span></p>
+</fieldset>
+<fieldset class="card q" data-id="Q4" data-answer="b">
+  <legend><span class="en ">What does the context window include?</span><span class="ur ">پس منظر ونڈو میں کیا شامل ہوتا ہے؟</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a"><input type="radio" name="Q4" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">Only your last message</span><span class="ur ">صرف آپ کا آخری پیغام</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b" data-correct="1"><input type="radio" name="Q4" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">All text in the conversation, including the answer</span><span class="ur ">گفتگو کا سارا متن، جواب بھی شامل۔</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q4" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">Everything on the internet</span><span class="ur ">انٹرنیٹ پر موجود سب کچھ</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">Anthropic defines it as all the text the model can reference, including its response.</span><span class="ur ">Anthropic کے مطابق یہ وہ سارا متن ہے جو ماڈل دیکھ سکتا ہے، اس کا جواب بھی شامل۔</span></p>
+</fieldset>
+<fieldset class="card q" data-id="Q5" data-answer="b">
+  <legend><span class="en ">Does memory change the model permanently?</span><span class="ur ">کیا میموری ماڈل کو ہمیشہ کے لیے بدل دیتی ہے؟</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a"><input type="radio" name="Q5" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">Yes, it trains it again</span><span class="ur ">ہاں، یہ اسے دوبارہ ٹرین کرتی ہے</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b" data-correct="1"><input type="radio" name="Q5" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">No, it is saved context shown later</span><span class="ur ">نہیں، یہ سیو شدہ پس منظر ہے، جو ایپ بعد میں دکھاتی ہے۔</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q5" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">Only on the free plan</span><span class="ur ">صرف مفت پلان میں</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">Memory is stored context, not training. [Simplification: behaviour varies by app.]</span><span class="ur ">میموری سیو شدہ پس منظر ہے، ٹریننگ نہیں۔ [سادہ الفاظ: ہر ایپ میں یہ کچھ اور طرح چلتا ہے۔]</span></p>
+</fieldset>
+<button type="submit" class="primary"><span class="en ">Check my answers</span><span class="ur ">میرے جواب چیک کریں</span></button>
+</form>
+      </section>
+      <section id="review" data-reveal aria-labelledby="review-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">07</span><h2 id="review-title"><span class="en ">Come back to this</span><span class="ur ">اس پر واپس آئیں</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<div class="reminder">
+  <span class="reminder-mark" aria-hidden="true">3d</span>
+  <div>
+    <p class="note-label"><span class="en ">after 3 days</span><span class="ur ">3 دن بعد</span></p>
+    <div class="en ">App, model, prompt, token: explain each to me in one line.</div><div class="ur ">ایپ، ماڈل، پرامپٹ، ٹوکن: ہر ایک کو ایک ایک لائن میں سمجھائیں۔</div>
+  </div>
+</div>
+<div class="reminder">
+  <span class="reminder-mark" aria-hidden="true">3w</span>
+  <div>
+    <p class="note-label"><span class="en ">after 3 weeks</span><span class="ur ">3 ہفتے بعد</span></p>
+    <div class="en ">Draw the desk, notebook and library picture from memory. What is context, memory and training?</div><div class="ur ">میز، کاپی اور لائبریری کی تصویر یاد سے بنائیں۔ پھر بتائیں: پس منظر، میموری اور ٹریننگ کیا ہیں؟</div>
+  </div>
+</div>
+      </section>
+    </div>
+  </div>
+</main>
+<script src="/ai-for-everyone/assets/app.js"></script>
+</body>
+</html>

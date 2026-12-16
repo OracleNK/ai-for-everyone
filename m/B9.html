@@ -1,0 +1,644 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>try{var l=localStorage.getItem("aife:lang");if(l==="en"||l==="ur"){document.documentElement.lang=l;document.documentElement.dir=(l==="ur"?"rtl":"ltr");}}catch(e){}</script>
+<title data-en="Jargon 2: Open vs Closed, Local vs Cloud, API, Stack, Coding, Weights" data-ur="ٹیکنیکل الفاظ 2: اوپن یا کلوزڈ، لوکل یا کلاؤڈ، API، اسٹیک، کوڈنگ، ویٹس">ٹیکنیکل الفاظ 2: اوپن یا کلوزڈ، لوکل یا کلاؤڈ، API، اسٹیک، کوڈنگ، ویٹس</title>
+<meta name="theme-color" content="#F7F1E3">
+<link rel="preload" href="/ai-for-everyone/assets/fonts/Manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ai-for-everyone/assets/app.css">
+<link rel="manifest" href="/ai-for-everyone/manifest.webmanifest">
+</head>
+<body class="lang-ur student" data-tenant="default" data-base="/ai-for-everyone/" data-public="1" data-module="B9">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <nav class="pill-nav" aria-label="Main">
+    <a class="brand" href="/ai-for-everyone/">
+      <span class="brand-name" data-brand>AI for Everyone</span>
+      <span class="brand-ur" lang="ur" dir="rtl">سب کے لیے AI</span>
+    </a>
+    <div class="nav-tools">
+      <button id="lang-toggle" type="button" aria-label="Switch language">
+        <span class="lang-opt lang-en-opt">English</span><span class="lang-opt lang-ur-opt" lang="ur" dir="rtl">اردو</span>
+      </button>
+    </div>
+  </nav>
+</header>
+<main class="student" id="main">
+  <section class="hero" data-reveal aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="en ">B9 · 33 min · Cycle B</span><span class="ur ">B9 · 33 منٹ · سائیکل B</span></p>
+      <h1 class="hero-title" id="hero-title"><span class="en ">Jargon 2: Open vs Closed, Local vs Cloud, API, Stack, Coding, Weights</span><span class="ur ">ٹیکنیکل الفاظ 2: اوپن یا کلوزڈ، لوکل یا کلاؤڈ، API، اسٹیک، کوڈنگ، ویٹس</span></h1>
+      <p class="hero-ur" lang="ur" dir="rtl">ٹیکنیکل الفاظ 2: اوپن یا کلوزڈ، لوکل یا کلاؤڈ، API، اسٹیک، کوڈنگ، ویٹس</p>
+      <div class="progress-wrap">
+        <div class="progress-meta"><span class="label"><span class="en ">Progress</span><span class="ur ">پیش رفت</span></span><span class="count" id="progress-count"><span class="en">0 of 24 steps</span><span class="ur">24 میں سے 0 قدم</span></span></div>
+        <div class="progress" role="progressbar" aria-label="0 of 24 steps" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0"><div class="bar" id="bar"></div></div>
+      </div>
+      <div class="hero-actions">
+        <a class="continue" href="#lessons"><span class="en ">Continue lesson 1</span><span class="ur ">پہلا سبق جاری رکھیں</span>          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <span class="hero-note"><span class="en ">Your progress is saved on this device.</span><span class="ur ">آپ کی پیش رفت اسی ڈیوائس پر محفوظ رہتی ہے۔</span></span>
+      </div>
+    </div>
+    <figure class="plate video-plate">
+    <div class="plate-frame video-frame">
+      <div class="video-placeholder">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.4"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>
+        <p class="video-soon"><span class="en ">Intro video coming soon</span><span class="ur ">تعارفی ویڈیو جلد آ رہی ہے</span></p>
+      </div>
+    </div>
+    <figcaption><span class="plate-caption"><span class="en ">Intro video</span><span class="ur ">تعارفی ویڈیو</span></span><span class="plate-no">B9</span></figcaption>
+</figure>
+  </section>
+  <div class="layout">
+    <aside class="toc" aria-label="On this page">
+  <p class="toc-title"><span class="en ">On this page</span><span class="ur ">اس صفحے پر</span></p>
+  <ol><li><a href="#jargon"><span class="n">01</span><span class="en ">Words you will meet</span><span class="ur ">یہ لفظ آپ کو ملیں گے</span></a></li><li><a href="#lessons"><span class="n">02</span><span class="en ">Lessons</span><span class="ur ">اسباق</span></a></li><li><a href="#demos"><span class="n">03</span><span class="en ">Try it</span><span class="ur ">کر کے دیکھیں</span></a></li><li><a href="#misconceptions"><span class="n">04</span><span class="en ">What people get wrong</span><span class="ur ">لوگ کیا غلط سمجھتے ہیں</span></a></li><li><a href="#practice"><span class="n">05</span><span class="en ">Your task</span><span class="ur ">آپ کا کام</span></a></li><li><a href="#quiz-section"><span class="n">06</span><span class="en ">Quiz</span><span class="ur ">کوئز</span></a></li><li><a href="#review"><span class="n">07</span><span class="en ">Come back to this</span><span class="ur ">اس پر واپس آئیں</span></a></li></ol>
+</aside>
+    <div class="content">
+      <section id="jargon" data-reveal aria-labelledby="jargon-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">01</span><h2 id="jargon-title"><span class="en ">Words you will meet</span><span class="ur ">یہ لفظ آپ کو ملیں گے</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+        <div class="words">
+<article class="card term">
+  <span class="word-index">Word 01</span>
+  <h3><span class="en ">Open (weights)</span><span class="ur ">اوپن (ویٹس)</span></h3>
+  <div class="en plain">The model file is downloadable; you can run or change it.</div><div class="ur plain">ماڈل کی فائل ڈاؤن لوڈ ہو سکتی ہے؛ آپ اسے چلا بھی سکتے ہیں اور بدل بھی۔</div>
+  <p class="analogy"><span class="en ">A recipe you can take home.</span><span class="ur ">ایسی ترکیب جو آپ گھر لے جا سکیں۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 02</span>
+  <h3><span class="en ">Closed</span><span class="ur ">کلوزڈ</span></h3>
+  <div class="en plain">You can use it, but not download its insides.</div><div class="ur plain">آپ اسے استعمال کر سکتے ہیں، پر اندر کی چیز ڈاؤن لوڈ نہیں کر سکتے۔</div>
+  <p class="analogy"><span class="en ">A restaurant: you eat, you do not get the kitchen.</span><span class="ur ">ریستوران سمجھیں: کھانا ملتا ہے، باورچی خانہ نہیں۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 03</span>
+  <h3><span class="en ">Weights</span><span class="ur ">ویٹس</span></h3>
+  <div class="en plain">The learned numbers inside a model.</div><div class="ur plain">ماڈل کے اندر جو نمبر سیکھے گئے ہیں، وہی ویٹس ہیں۔</div>
+  <p class="analogy"><span class="en ">The recipe measurements written down.</span><span class="ur ">ترکیب میں لکھی ہوئی مقدار سمجھیں۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 04</span>
+  <h3><span class="en ">Local</span><span class="ur ">لوکل</span></h3>
+  <div class="en plain">Runs on your own device.</div><div class="ur plain">آپ کے اپنے ڈیوائس پر ہی چلتا ہے۔</div>
+  <p class="analogy"><span class="en ">Cooking at home.</span><span class="ur ">بالکل گھر پر کھانا پکانا۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 05</span>
+  <h3><span class="en ">Cloud</span><span class="ur ">کلاؤڈ</span></h3>
+  <div class="en plain">Runs on someone else's servers over the internet.</div><div class="ur plain">انٹرنیٹ کے راستے کسی اور کے سرور پر چلتا ہے۔</div>
+  <p class="analogy"><span class="en ">Ordering from a restaurant.</span><span class="ur ">ریستوران سے کھانا منگوانا۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 06</span>
+  <h3><span class="en ">API</span><span class="ur ">API</span></h3>
+  <div class="en plain">A way for one program to ask another program.</div><div class="ur plain">ایک پروگرام دوسرے پروگرام سے کیسے پوچھتا ہے، وہ طریقہ۔</div>
+  <p class="analogy"><span class="en ">A waiter taking your order to the kitchen.</span><span class="ur ">ویٹر جو آپ کا آرڈر باورچی خانے تک پہنچاتا ہے۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 07</span>
+  <h3><span class="en ">Stack</span><span class="ur ">اسٹیک</span></h3>
+  <div class="en plain">The layers something is built from.</div><div class="ur plain">وہ تہیں، جن کے اوپر نیچے رکھ کر کوئی چیز بنتی ہے۔</div>
+  <p class="analogy"><span class="en ">Foundation, floors, roof.</span><span class="ur ">بنیاد، منزلیں، چھت۔</span></p>
+
+</article>
+<article class="card term">
+  <span class="word-index">Word 08</span>
+  <h3><span class="en ">Coding</span><span class="ur ">کوڈنگ</span></h3>
+  <div class="en plain">Writing instructions a computer runs.</div><div class="ur plain">ایسی ہدایات لکھنا جو کمپیوٹر چلا سکے۔</div>
+  <p class="analogy"><span class="en ">Writing a recipe for a machine.</span><span class="ur ">مشین کے لیے ترکیب لکھنا سمجھیں۔</span></p>
+
+</article>
+        </div>
+      </section>
+      <section id="lessons" data-reveal aria-labelledby="lessons-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">02</span><h2 id="lessons-title"><span class="en ">Lessons</span><span class="ur ">اسباق</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<article class="lesson" id="L1" data-lesson="L1">
+  <header class="lesson-head">
+    <span class="lesson-badge" aria-hidden="true">L1</span>
+    <h3 class="lesson-title"><span class="en ">Open or closed?</span><span class="ur ">اوپن یا کلوزڈ؟</span></h3>
+    <div class="lesson-meta"><span class="meta-pill"><span class="en ">11 min</span><span class="ur ">11 منٹ</span></span><span class="meta-pill"><span class="en ">open / closed, weights</span><span class="ur ">اوپن / کلوزڈ، ویٹس</span></span></div>
+  </header>
+  <div class="lesson-steps">
+  <div class="steps">
+    <div class="step" data-step="L1:Hook">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Start</span><span class="ur ">شروع</span></span>
+        <span class="step-time">0:00-1:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Two quick questions from B8: what is the difference between a model and an app? What is a token? Now: a model says &quot;free&quot;. Then a licence page opens. Free does not mean open.</div><div class="ur say">B8 سے دو چھوٹے سوال: ماڈل اور ایپ میں کیا فرق ہے؟ ٹوکن کیا ہے؟ اب یہ دیکھیں: ماڈل پر لکھا ہے مفت۔ پھر لائسنس کا صفحہ کھلتا ہے۔ مفت کا مطلب کھلا نہیں ہوتا۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Activate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Think back</span><span class="ur ">پہلے سوچیں</span></span>
+        <span class="step-time">1:00-2:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">A shop can give free tea without giving you the recipe.</div><div class="ur say">دکان مفت چائے دے سکتی ہے، پر ترکیب نہیں دے گی۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Promise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">What you will learn</span><span class="ur ">آج کیا سیکھیں گے</span></span>
+        <span class="step-time">2:00-3:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">By the end you can ask: can this model be downloaded, or only used?</div><div class="ur say">آخر تک آپ پوچھ لیں گے: یہ ماڈل ڈاؤن لوڈ ہو سکتا ہے یا صرف استعمال؟</div>
+
+    </div>
+    <div class="step" data-step="L1:Demonstrate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Watch this</span><span class="ur ">دیکھیں</span></span>
+        <span class="step-time">3:00-6:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Two cards on screen. Open: you can download it, run it, and change it, but the licence still applies. Closed: you use it through the app or the API only. And in both cases, weights are the learned numbers inside.</div><div class="ur say">اسکرین پر دو کارڈ۔ اوپن: آپ ڈاؤن لوڈ کر سکتے ہیں، چلا سکتے ہیں، بدل سکتے ہیں، پر لائسنس پھر بھی لاگو ہے۔ کلوزڈ: صرف ایپ یا API سے استعمال۔ اور دونوں میں ویٹس وہی اندر کے سیکھے ہوئے نمبر ہیں۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Do it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Your turn</span><span class="ur ">اب آپ</span></span>
+        <span class="step-time">6:00-8:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Read the licence line of one model page, or watch the demo, and say: open, closed, or not sure.</div><div class="ur say">کسی ماڈل کے صفحے کی لائسنس والی لائن پڑھیں، یا ڈیمو دیکھ لیں، اور کہیں: اوپن، کلوزڈ، یا پکا نہیں۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Check">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Quick check</span><span class="ur ">چھوٹا سوال</span></span>
+        <span class="step-time">8:00-9:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Does open weights mean everything is free and unrestricted? No, because the licence can still have conditions.</div><div class="ur say">کیا اوپن ویٹس کا مطلب سب کچھ مفت اور بغیر شرط ہے؟ نہیں۔ لائسنس میں شرطیں ہو سکتی ہیں۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Summarise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">In short</span><span class="ur ">خلاصہ</span></span>
+        <span class="step-time">9:00-10:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Open: you get the recipe. Closed: you get the dish. Always read the licence.</div><div class="ur say">اوپن (کھلا): ترکیب ملتی ہے۔ کلوزڈ (بند): پکا ہوا کھانا ملتا ہے۔ اور لائسنس ہمیشہ پڑھیں۔</div>
+
+    </div>
+    <div class="step" data-step="L1:Space it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Come back later</span><span class="ur ">بعد میں واپس</span></span>
+        <span class="step-time">10:00-11:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">In 3 days, find one open model and one closed model, and name them.</div><div class="ur say">3 دن بعد ایک اوپن اور ایک کلوزڈ ماڈل ڈھونڈیں اور ان کے نام بتائیں۔</div>
+
+    </div>
+  </div>
+  </div>
+</article>
+<article class="lesson" id="L2" data-lesson="L2">
+  <header class="lesson-head">
+    <span class="lesson-badge" aria-hidden="true">L2</span>
+    <h3 class="lesson-title"><span class="en ">Local or cloud?</span><span class="ur ">لوکل یا کلاؤڈ؟</span></h3>
+    <div class="lesson-meta"><span class="meta-pill"><span class="en ">11 min</span><span class="ur ">11 منٹ</span></span><span class="meta-pill"><span class="en ">local / cloud, API</span><span class="ur ">لوکل / کلاؤڈ، API</span></span></div>
+  </header>
+  <div class="lesson-lock" hidden>
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+    <p class="lesson-lock-msg"><span class="en ">Finish Lesson 1 to open this lesson</span><span class="ur ">یہ سبق کھولنے کے لیے پہلے سبق 1 مکمل کریں</span></p>
+  </div>
+  <div class="lesson-steps">
+  <div class="steps">
+    <div class="step" data-step="L2:Hook">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Start</span><span class="ur ">شروع</span></span>
+        <span class="step-time">0:00-1:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">The internet is gone. Will the AI work or stop?</div><div class="ur say">انٹرنیٹ چلا گیا تو AI چلے گا یا رک جائے گا؟</div>
+
+    </div>
+    <div class="step" data-step="L2:Activate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Think back</span><span class="ur ">پہلے سوچیں</span></span>
+        <span class="step-time">1:00-2:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">You already choose: download music to listen offline, or stream it using data.</div><div class="ur say">آپ یہ چناؤ پہلے بھی کرتے ہیں: گانا ڈاؤن لوڈ کر کے آف لائن سنیں، یا ڈیٹا سے اسٹریم کریں۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Promise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">What you will learn</span><span class="ur ">آج کیا سیکھیں گے</span></span>
+        <span class="step-time">2:00-3:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">By the end you can decide which job belongs offline and which online.</div><div class="ur say">آخر تک آپ طے کر لیں گے: کون سا کام آف لائن، کون سا آن لائن۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Demonstrate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Watch this</span><span class="ur ">دیکھیں</span></span>
+        <span class="step-time">3:00-6:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">I show a local app on a laptop and a web app on a phone. Draw the path. Cloud: your phone, then the internet, then the company's servers, then the answer comes back. Local: your phone, then the answer, with no internet.</div><div class="ur say">لیپ ٹاپ پر لوکل ایپ اور فون پر ویب ایپ دکھاتا ہوں۔ اب راستہ بنائیں۔ کلاؤڈ: آپ کا فون، پھر انٹرنیٹ، پھر کمپنی کے سرور، پھر جواب واپس۔ لوکل: آپ کا فون، پھر جواب، انٹرنیٹ کے بغیر۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Do it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Your turn</span><span class="ur ">اب آپ</span></span>
+        <span class="step-time">6:00-8:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">List three of your own tasks and mark each: local, cloud, or does not matter. Example: a photo of a bill is fine in the cloud; notes from your own file can go either way; a private ID number should not be pasted at all.</div><div class="ur say">اپنے تین کام لکھیں اور ہر ایک پر لکھیں: لوکل، کلاؤڈ، یا کوئی فرق نہیں۔ جیسے: بل کی تصویر کلاؤڈ میں ٹھیک ہے؛ اپنی فائل کے نوٹس دونوں طرح؛ اور ذاتی شناختی نمبر کہیں پیسٹ نہ کریں۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Check">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Quick check</span><span class="ur ">چھوٹا سوال</span></span>
+        <span class="step-time">8:00-9:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">What hardware does local AI run on? Your own device.</div><div class="ur say">لوکل AI کس ہارڈویئر پر چلتا ہے؟ آپ کے اپنے ڈیوائس پر ہی۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Summarise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">In short</span><span class="ur ">خلاصہ</span></span>
+        <span class="step-time">9:00-10:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Local runs on your device and works offline. It is more private by design, but it needs power and storage. Cloud runs on their servers, stays online, and is easy on a small phone.</div><div class="ur say">لوکل آپ کے ڈیوائس پر چلتا ہے اور آف لائن بھی کام کرتا ہے۔ یہ ڈیزائن سے زیادہ نجی ہے، پر پاور اور اسٹوریج چاہتا ہے۔ کلاؤڈ ان کے سرور پر چلتا ہے، آن لائن رہتا ہے، اور چھوٹے فون پر آسان ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L2:Space it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Come back later</span><span class="ur ">بعد میں واپس</span></span>
+        <span class="step-time">10:00-11:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">In 3 weeks, check how much storage a local model would need on your phone.</div><div class="ur say">3 ہفتے بعد دیکھیں: لوکل ماڈل آپ کے فون پر کتنی جگہ لے گا؟</div>
+
+    </div>
+  </div>
+  </div>
+</article>
+<article class="lesson" id="L3" data-lesson="L3">
+  <header class="lesson-head">
+    <span class="lesson-badge" aria-hidden="true">L3</span>
+    <h3 class="lesson-title"><span class="en ">API, stack, coding: who is what?</span><span class="ur ">API، اسٹیک، کوڈنگ: کون کیا ہے؟</span></h3>
+    <div class="lesson-meta"><span class="meta-pill"><span class="en ">11 min</span><span class="ur ">11 منٹ</span></span><span class="meta-pill"><span class="en ">stack, coding</span><span class="ur ">اسٹیک، کوڈنگ</span></span></div>
+  </header>
+  <div class="lesson-lock" hidden>
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+    <p class="lesson-lock-msg"><span class="en ">Finish Lesson 2 to open this lesson</span><span class="ur ">یہ سبق کھولنے کے لیے پہلے سبق 2 مکمل کریں</span></p>
+  </div>
+  <div class="lesson-steps">
+  <div class="steps">
+    <div class="step" data-step="L3:Hook">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Start</span><span class="ur ">شروع</span></span>
+        <span class="step-time">0:00-1:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">On one side a chat app, on the other a code snippet. Are they talking to the same model?</div><div class="ur say">ایک طرف چیٹ ایپ، دوسری طرف کوڈ کا ایک ٹکڑا۔ کیا یہ دونوں ایک ہی ماڈل سے بات کر رہے ہیں؟</div>
+
+    </div>
+    <div class="step" data-step="L3:Activate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Think back</span><span class="ur ">پہلے سوچیں</span></span>
+        <span class="step-time">1:00-2:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">You order at a counter, which is the app. The kitchen, the model, is behind. The waiter, the API, carries the order.</div><div class="ur say">آپ کاؤنٹر پر آرڈر دیتے ہیں، وہی ایپ ہے۔ باورچی خانہ پیچھے ہے، وہی ماڈل۔ اور ویٹر آرڈر لے جاتا ہے، وہی API۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Promise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">What you will learn</span><span class="ur ">آج کیا سیکھیں گے</span></span>
+        <span class="step-time">2:00-3:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">By the end you can separate three words: API, stack, coding.</div><div class="ur say">آخر تک آپ تینوں لفظ الگ کر لیں گے: API، اسٹیک، کوڈنگ۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Demonstrate">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Watch this</span><span class="ur ">دیکھیں</span></span>
+        <span class="step-time">3:00-6:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Draw the stack: app on top, then API, then model, then cloud or infrastructure at the bottom. The API is the middle door, not an app. Then I show three lines of Python that send a message, or just read them aloud.</div><div class="ur say">اسٹیک بنائیں: اوپر ایپ، پھر API، پھر ماڈل، نیچے کلاؤڈ یا انفراسٹرکچر۔ API درمیان کا دروازہ ہے، کوئی ایپ نہیں۔ پھر Python کی تین لائنیں دکھاتا ہوں جو پیغام بھیجتی ہیں، یا صرف پڑھ کر سنا دیتا ہوں۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Do it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Your turn</span><span class="ur ">اب آپ</span></span>
+        <span class="step-time">6:00-8:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Draw the stack with your chosen app at the top and &quot;internet&quot; at the bottom.</div><div class="ur say">اپنی پسند کی ایپ اوپر اور انٹرنیٹ نیچے رکھ کر اسٹیک بنائیں۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Check">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Quick check</span><span class="ur ">چھوٹا سوال</span></span>
+        <span class="step-time">8:00-9:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">Is the API for opening an app? No, it is for one program to talk to another.</div><div class="ur say">کیا API ایپ کھولنے کے لیے ہے؟ نہیں۔ یہ تو ایک پروگرام کے دوسرے سے بات کرنے کے لیے ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Summarise">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">In short</span><span class="ur ">خلاصہ</span></span>
+        <span class="step-time">9:00-10:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">The API is a door for programs, the stack is the layers, and coding is writing instructions. You can use AI without coding, and coding is for building.</div><div class="ur say">API پروگراموں کا دروازہ ہے، اسٹیک تہیں ہیں، اور کوڈنگ ہدایات لکھنا۔ AI آپ بغیر کوڈنگ بھی استعمال کر سکتے ہیں، کوڈنگ بنانے کے لیے ہے۔</div>
+
+    </div>
+    <div class="step" data-step="L3:Space it">
+      <label class="step-head">
+        <input type="checkbox" class="done">
+        <span class="step-name"><span class="en ">Come back later</span><span class="ur ">بعد میں واپس</span></span>
+        <span class="step-time">10:00-11:00</span>
+        <span class="step-state">
+          <span class="st-done"><span class="en ">Done</span><span class="ur ">مکمل</span></span>
+          <span class="st-current"><span class="en ">Now</span><span class="ur ">اب</span></span>
+          <span class="st-next"><span class="en ">Next</span><span class="ur ">آگے</span></span>
+        </span>
+      </label>
+      <div class="en say">In 3 weeks, look at one app's &quot;built with&quot; or help page and name one layer.</div><div class="ur say">3 ہفتے بعد کسی ایپ کا built with یا مدد والا صفحہ دیکھیں، اور ایک تہہ کا نام بتائیں۔</div>
+
+    </div>
+  </div>
+  </div>
+</article>
+      </section>
+      <section id="demos" data-reveal aria-labelledby="demos-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">03</span><h2 id="demos-title"><span class="en ">Try it</span><span class="ur ">کر کے دیکھیں</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<article class="card demo" id="D1">
+  <h3><span class="en ">Local vs cloud check</span><span class="ur ">لوکل یا کلاؤڈ، ذرا جانچیں</span></h3>
+  
+  <ul class="demo-list"><li><span class="en ">Task: &quot;summarise a public news article&quot;. Cloud is fine.</span><span class="ur ">کام: کسی پبلک خبر کا خلاصہ۔ کلاؤڈ ٹھیک ہے۔</span></li><li><span class="en ">Task: &quot;work on my medical report&quot;. Prefer a tool you trust, check its data policy, or redact names first. Local is an option if you have the device.</span><span class="ur ">کام: میری میڈیکل رپورٹ پر کام۔ ایسا ٹول چنیں جس پر بھروسا ہو، اس کی ڈیٹا پالیسی دیکھیں، یا پہلے نام مٹا دیں۔ ڈیوائس مضبوط ہو تو لوکل بھی آپشن ہے۔</span></li><li><span class="en ">Task: &quot;generate 10 captions&quot;. Cloud is fine and cheap on data if the captions are short.</span><span class="ur ">کام: 10 کپشن بنانا۔ کلاؤڈ ٹھیک ہے، اور ڈیٹا بھی کم لگے گا اگر کپشن چھوٹے ہوں۔</span></li></ul>
+</article>
+<article class="card demo" id="D2">
+  <h3><span class="en ">API in plain words</span><span class="ur ">API، آسان لفظوں میں</span></h3>
+  
+  <ul class="demo-list"><li><span class="en ">Chat app: you type, you read.</span><span class="ur ">چیٹ ایپ: آپ لکھتے ہیں اور آپ ہی پڑھتے ہیں۔</span></li><li><span class="en ">API: an app types, another app reads. Same model, no human in the middle.</span><span class="ur ">API: ایک ایپ لکھتی ہے، دوسری پڑھتی ہے۔ ماڈل وہی، درمیان میں کوئی انسان نہیں۔</span></li></ul>
+</article>
+<article class="card demo" id="D3">
+  <h3><span class="en ">Stack drawing</span><span class="ur ">اسٹیک کی ڈرائنگ</span></h3>
+  
+  <ul class="demo-list"><li><span class="en ">App you use: for example a chat app on your phone.</span><span class="ur ">جو ایپ آپ استعمال کرتے ہیں: جیسے فون کی چیٹ ایپ۔</span></li><li><span class="en ">API: the door between programs.</span><span class="ur ">API: پروگراموں کے بیچ دروازہ۔</span></li><li><span class="en ">Model: the trained engine.</span><span class="ur ">ماڈل: سکھایا ہوا انجن۔</span></li><li><span class="en ">Infrastructure: servers, cloud, or your own device.</span><span class="ur ">انفراسٹرکچر: سرور، کلاؤڈ، یا آپ کا اپنا ڈیوائس۔</span></li></ul>
+</article>
+      </section>
+      <section id="misconceptions" data-reveal aria-labelledby="misconceptions-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">04</span><h2 id="misconceptions-title"><span class="en ">What people get wrong</span><span class="ur ">لوگ کیا غلط سمجھتے ہیں</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“Open means free and unrestricted.”</span><span class="ur ">“اوپن مطلب مفت اور کوئی پابندی نہیں۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">Open weights are not open source; read the licence.</span><span class="ur ">اوپن ویٹس اوپن سورس نہیں ہوتے، لائسنس ضرور پڑھیں۔</span></p></div>
+  </div>
+
+</div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“Local is always better.”</span><span class="ur ">“لوکل ہمیشہ بہتر ہوتا ہے۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">It is more private by design, but it needs a strong device and can be slower.</span><span class="ur ">یہ ڈیزائن سے زیادہ نجی ہے، پر مضبوط ڈیوائس چاہتا ہے اور سست بھی ہو سکتا ہے۔</span></p></div>
+  </div>
+
+</div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“Cloud is bad.”</span><span class="ur ">“کلاؤڈ برا ہوتا ہے۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">Cloud lets a cheap phone do big work; the trade-off is your data going to a provider.</span><span class="ur ">کلاؤڈ سستے فون سے بڑا کام کرا دیتا ہے؛ سودے میں آپ کا ڈیٹا پرووائیڈر کے پاس جاتا ہے۔</span></p></div>
+  </div>
+
+</div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“API is an app.”</span><span class="ur ">“API ایک ایپ ہے۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">It is an interface for programs.</span><span class="ur ">یہ پروگراموں کے لیے انٹرفیس ہے، ایپ نہیں۔</span></p></div>
+  </div>
+
+</div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“I need coding to use AI.”</span><span class="ur ">“AI استعمال کرنے کے لیے کوڈنگ چاہیے۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">No, to use it; yes, if you want to build automations.</span><span class="ur ">استعمال کے لیے نہیں۔ ہاں، اگر آپ آٹومیشن بنانا چاہیں تو چاہیے۔</span></p></div>
+  </div>
+
+</div>
+<div class="card mis">
+  <div class="pair">
+    <div class="note-card"><p class="note-label"><span class="en ">People think</span><span class="ur ">لوگ سمجھتے ہیں</span></p><p class="wrong-think"><span class="en ">“Weights are the training data.”</span><span class="ur ">“ویٹس ٹریننگ کا ڈیٹا ہیں۔”</span></p></div>
+    <div class="note-card"><p class="note-label"><span class="en ">Actually</span><span class="ur ">اصل میں</span></p><p class="wrong-fix"><span class="en ">Weights are learned numbers, not the original text.</span><span class="ur ">ویٹس سیکھے ہوئے نمبر ہیں، اصل متن نہیں۔</span></p></div>
+  </div>
+
+</div>
+      </section>
+      <section id="practice" data-reveal aria-labelledby="practice-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">05</span><h2 id="practice-title"><span class="en ">Your task</span><span class="ur ">آپ کا کام</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+        <div class="note-card">
+          <p class="note-label"><span class="en ">Say it back</span><span class="ur ">ایک بار دہرائیں</span></p>
+          <div class="en ">On your own phone: open the help or &quot;about&quot; page of one AI app you use. Find one line about where it runs (cloud/online) or what it stores. Screenshot it and write: &quot;This is ___, because the page says ___.&quot; Then draw the 4-layer stack with that app at the top.</div><div class="ur ">اپنے فون پر: جو AI ایپ آپ استعمال کرتے ہیں، اس کا مدد یا about صفحہ کھولیں۔ ایک لائن ڈھونڈیں جو بتائے کہ یہ کہاں چلتی ہے (کلاؤڈ/آن لائن) یا کیا سیو کرتی ہے۔ اسکرین شاٹ لیں اور لکھیں: یہ ___ ہے، کیونکہ صفحہ کہتا ہے ___۔ پھر اسی ایپ کو اوپر رکھ کر 4 تہوں والا اسٹیک بنائیں۔</div>
+        </div>
+      </section>
+      <section id="quiz-section" data-reveal aria-labelledby="quiz-section-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">06</span><h2 id="quiz-section-title"><span class="en ">Quiz</span><span class="ur ">کوئز</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<form id="quiz" data-module="B9">
+<fieldset class="card q" data-id="Q1" data-answer="b">
+  <legend><span class="en ">What are weights?</span><span class="ur ">ویٹس کیا ہیں؟</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a"><input type="radio" name="Q1" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">The original training text</span><span class="ur ">اصل ٹریننگ متن</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b" data-correct="1"><input type="radio" name="Q1" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">The trained parameters, the learned numbers</span><span class="ur ">سکھائے ہوئے پیرامیٹر، سیکھے ہوئے نمبر</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q1" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">The buttons in the app</span><span class="ur ">ایپ کے بٹن</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">They are learned numbers, not the original dataset.</span><span class="ur ">یہ سیکھے ہوئے نمبر ہیں، اصل ڈیٹا سیٹ نہیں۔</span></p>
+</fieldset>
+<fieldset class="card q" data-id="Q2" data-answer="b">
+  <legend><span class="en ">&quot;Open weights always means open source.&quot; True or false?</span><span class="ur ">اوپن ویٹس کا مطلب ہمیشہ اوپن سورس ہوتا ہے۔ سچ یا جھوٹ؟</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a"><input type="radio" name="Q2" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">True</span><span class="ur ">سچ</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b" data-correct="1"><input type="radio" name="Q2" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">False, licences can restrict use</span><span class="ur ">جھوٹ، لائسنس استعمال پر پابندی لگا سکتا ہے۔</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q2" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">Only in Pakistan</span><span class="ur ">صرف پاکستان میں</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">Hugging Face says open weights are not the same as open source.</span><span class="ur ">Hugging Face کہتا ہے کہ اوپن ویٹس اور اوپن سورس ایک چیز نہیں۔</span></p>
+</fieldset>
+<fieldset class="card q" data-id="Q3" data-answer="b">
+  <legend><span class="en ">Where does cloud AI run?</span><span class="ur ">کلاؤڈ AI کہاں چلتا ہے؟</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a"><input type="radio" name="Q3" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">On your own phone</span><span class="ur ">آپ کے اپنے فون پر</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b" data-correct="1"><input type="radio" name="Q3" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">On a provider's remote servers, over the internet</span><span class="ur ">پرووائیڈر کے دور والے سرور پر، انٹرنیٹ کے راستے</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q3" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">Inside the app icon</span><span class="ur ">ایپ کے آئیکن کے اندر</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">You do not own the hardware it runs on.</span><span class="ur ">جس ہارڈویئر پر وہ چلتا ہے، وہ آپ کا نہیں ہوتا۔</span></p>
+</fieldset>
+<fieldset class="card q" data-id="Q4" data-answer="a">
+  <legend><span class="en ">What is an API for?</span><span class="ur ">API کس لیے ہے؟</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a" data-correct="1"><input type="radio" name="Q4" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">One program to interact with another</span><span class="ur ">ایک پروگرام کے دوسرے سے بات کرنے کے لیے</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b"><input type="radio" name="Q4" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">A person to open an app</span><span class="ur ">انسان کے لیے ایپ کھولنا</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q4" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">To make images</span><span class="ur ">تصویریں بنانے کے لیے</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">It is a program interface, not a human interface.</span><span class="ur ">یہ پروگرام کا انٹرفیس ہے، انسان کا نہیں۔</span></p>
+</fieldset>
+<fieldset class="card q" data-id="Q5" data-answer="b">
+  <legend><span class="en ">Do you need coding to use ChatGPT?</span><span class="ur ">کیا ChatGPT استعمال کرنے کے لیے کوڈنگ چاہیے؟</span></legend>
+  <div class="quiz-opts">
+    <label class="opt" data-key="a"><input type="radio" name="Q5" value="a"> <span class="opt-letter" aria-hidden="true">a</span><span class="en ">Yes, always</span><span class="ur ">ہاں، ہمیشہ</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="b" data-correct="1"><input type="radio" name="Q5" value="b"> <span class="opt-letter" aria-hidden="true">b</span><span class="en ">No, only to build your own tools or automations</span><span class="ur ">نہیں، صرف اپنے ٹول یا آٹومیشن بنانے کے لیے</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+    <label class="opt" data-key="c"><input type="radio" name="Q5" value="c"> <span class="opt-letter" aria-hidden="true">c</span><span class="en ">Only for Urdu</span><span class="ur ">صرف اردو کے لیے</span><span class="opt-tag"><span class="en ">Correct</span><span class="ur ">درست</span></span></label>
+  </div>
+  <p class="why" hidden><span class="en ">Using an app needs no coding; building does.</span><span class="ur ">ایپ استعمال کرنے کے لیے کوڈنگ نہیں، بنانے کے لیے چاہیے۔</span></p>
+</fieldset>
+<button type="submit" class="primary"><span class="en ">Check my answers</span><span class="ur ">میرے جواب چیک کریں</span></button>
+</form>
+      </section>
+      <section id="review" data-reveal aria-labelledby="review-title">
+  <div class="section-head"><span class="section-num" aria-hidden="true">07</span><h2 id="review-title"><span class="en ">Come back to this</span><span class="ur ">اس پر واپس آئیں</span></h2><span class="section-rule" aria-hidden="true"></span></div>
+<div class="reminder">
+  <span class="reminder-mark" aria-hidden="true">3d</span>
+  <div>
+    <p class="note-label"><span class="en ">after 3 days</span><span class="ur ">3 دن بعد</span></p>
+    <div class="en ">Open vs closed, local vs cloud, API: one line each.</div><div class="ur ">اوپن یا کلوزڈ، لوکل یا کلاؤڈ، API: ہر ایک کی ایک ایک لائن۔</div>
+  </div>
+</div>
+<div class="reminder">
+  <span class="reminder-mark" aria-hidden="true">3w</span>
+  <div>
+    <p class="note-label"><span class="en ">after 3 weeks</span><span class="ur ">3 ہفتے بعد</span></p>
+    <div class="en ">Draw the stack from memory and put one real app in it. Which layer would you want to build?</div><div class="ur ">یاد سے اسٹیک بنائیں اور اس میں کوئی اصلی ایپ رکھیں۔ آپ کون سی تہہ بنانا چاہیں گے؟</div>
+  </div>
+</div>
+      </section>
+    </div>
+  </div>
+</main>
+<script src="/ai-for-everyone/assets/app.js"></script>
+</body>
+</html>
